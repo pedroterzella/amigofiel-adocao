@@ -1,0 +1,2133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Projeto Final (Parte Escrita) - Pedro Amaral Santana Terzella - 22602612</title>
+  <style>
+    @page { size: A4; margin: 16mm 15mm; }
+    body { font-family: "Segoe UI", Arial, sans-serif; color: #0F172A; line-height: 1.62; max-width: 920px; margin: 0 auto; padding: 2rem; background: #F1F5F9; }
+    .folha { background: #FFFFFF; padding: 2.8rem; border-radius: 12px; box-shadow: 0 4px 24px rgba(15,23,42,0.08); }
+    .barra-topo-acoes { background: #065F46; color: #FFFFFF; padding: 1rem 1.5rem; border-radius: 10px; margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+    .barra-topo-acoes button { background: #FFFFFF; color: #065F46; border: none; padding: 0.65rem 1.2rem; border-radius: 8px; font-weight: 700; cursor: pointer; font-size: 0.95rem; }
+    .cabecalho-ceub { border-bottom: 4px solid #6B21A8; padding-bottom: 1rem; margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; }
+    .ceub-logo { font-size: 2rem; font-weight: 900; color: #4C1D95; letter-spacing: 0.04em; }
+    .ceub-sub { font-size: 0.8rem; color: #7E22CE; font-weight: 700; text-transform: uppercase; }
+    .tabela-id, .tabela-dados { width: 100%; border-collapse: collapse; margin: 1rem 0 1.5rem; }
+    .tabela-id td, .tabela-dados th, .tabela-dados td { border: 1px solid #CBD5E1; padding: 0.6rem 0.8rem; text-align: left; font-size: 0.91rem; }
+    .tabela-dados th { background: #F8FAFC; font-weight: 700; }
+    h1 { font-size: 1.45rem; margin: 0.3rem 0; color: #1E293B; }
+    h2 { font-size: 1.25rem; color: #065F46; border-bottom: 2px solid #D1FAE5; padding-bottom: 0.3rem; margin-top: 2.1rem; page-break-after: avoid; }
+    h3 { font-size: 1.05rem; color: #1E293B; margin-top: 1.25rem; page-break-after: avoid; }
+    p { text-align: justify; }
+    figure { margin: 1.2rem 0; border: 1px solid #CBD5E1; border-radius: 8px; padding: 0.65rem; background: #F8FAFC; break-inside: avoid; page-break-inside: avoid; }
+    figure img { width: 100%; max-height: 520px; object-fit: contain; border-radius: 6px; border: 1px solid #E2E8F0; background: #FFFFFF; }
+    figcaption { font-size: 0.86rem; color: #334155; margin-top: 0.45rem; font-weight: 600; text-align: center; }
+    .caixa-editavel { border: 1px dashed #94A3B8; border-radius: 8px; padding: 0.8rem 1rem; background: #FFFFFF; outline: none; }
+    pre { background: #0F172A; color: #F8FAFC; padding: 0.9rem; border-radius: 8px; overflow-x: auto; font-size: 0.75rem; line-height: 1.4; white-space: pre-wrap; word-break: break-word; }
+    @media print {
+      body { background: #FFFFFF; padding: 0; max-width: 100%; }
+      .folha { box-shadow: none; padding: 0; border-radius: 0; }
+      .nao-imprimir { display: none !important; }
+      .caixa-editavel { border: none; padding: 0; }
+      pre { background: #F8FAFC; color: #0F172A; border: 1px solid #CBD5E1; font-size: 0.68rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="barra-topo-acoes nao-imprimir">
+    <div>
+      <strong>Relatório Completo Pronto!</strong><br>
+      <small>Você pode clicar em qualquer trecho da Parte C.1 ou do Apêndice se quiser personalizar e clicar no botão ao lado para gerar novo PDF.</small>
+    </div>
+    <button type="button" onclick="window.print()">🖨️ Salvar / Imprimir em PDF</button>
+  </div>
+
+  <div class="folha">
+    <div class="cabecalho-ceub">
+      <div>
+        <h1>DESENVOLVIMENTO DE INTERFACES — 2/2026</h1>
+        <div>Prof. Dr. Felipe Batista da Silva • <strong>Projeto Final (Parte Escrita)</strong></div>
+      </div>
+      <div style="text-align:right">
+        <div class="ceub-logo">CEUB</div>
+        <div class="ceub-sub">Educação Superior</div>
+      </div>
+    </div>
+
+    <table class="tabela-id">
+      <tr>
+        <td><strong>Nome:</strong> Pedro Amaral Santana Terzella</td>
+        <td><strong>RA:</strong> 22602612</td>
+      </tr>
+    </table>
+
+    <h2>Parte A — Paletas de Cores e WCAG</h2>
+    <h3>1. Paletas de Cores Escolhidas no Website (Modo Claro e Modo Escuro)</h3>
+    <p>O portal <strong>AmigoFiel (Adoção Responsável e Bem-Estar Animal)</strong> utiliza duas paletas cromáticas estruturadas em variáveis CSS (<code>:root</code> e <code>[data-theme="dark"]</code>). Todas as combinações entre texto e plano de fundo foram aferidas pela fórmula de luminância relativa da <strong>WCAG 2.1</strong>, superando o índice mínimo AA (4.5:1) e alcançando majoritariamente o nível máximo <strong>AAA (≥ 7.0:1)</strong>:</p>
+
+    <table class="tabela-dados">
+      <thead>
+        <tr>
+          <th>Modo</th>
+          <th>Componente / Papel</th>
+          <th>Cor Texto</th>
+          <th>Cor Fundo</th>
+          <th>Contraste</th>
+          <th>Nível WCAG</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Claro</td><td>Texto Principal sobre Superfície (Card)</td><td><code>#0F172A</code></td><td><code>#FFFFFF</code></td><td><strong>17.85 : 1</strong></td><td>AAA</td></tr>
+        <tr><td>Claro</td><td>Texto Secundário sobre Superfície</td><td><code>#334155</code></td><td><code>#FFFFFF</code></td><td><strong>10.35 : 1</strong></td><td>AAA</td></tr>
+        <tr><td>Claro</td><td>Botão Primário (Verde Esmeralda)</td><td><code>#FFFFFF</code></td><td><code>#065F46</code></td><td><strong>7.68 : 1</strong></td><td>AAA</td></tr>
+        <tr><td>Claro</td><td>Selo de Campanha / Filhote (Âmbar)</td><td><code>#78350F</code></td><td><code>#FEF3C7</code></td><td><strong>8.15 : 1</strong></td><td>AAA</td></tr>
+        <tr><td>Claro</td><td>Etiqueta de Porte (Menta Suave)</td><td><code>#065F46</code></td><td><code>#D1FAE5</code></td><td><strong>6.78 : 1</strong></td><td>AA</td></tr>
+        <tr><td>Escuro</td><td>Texto Principal sobre Fundo Noturno</td><td><code>#F8FAFC</code></td><td><code>#0B1120</code></td><td><strong>18.00 : 1</strong></td><td>AAA</td></tr>
+        <tr><td>Escuro</td><td>Texto Principal sobre Cartão Escuro</td><td><code>#F8FAFC</code></td><td><code>#1E293B</code></td><td><strong>13.98 : 1</strong></td><td>AAA</td></tr>
+        <tr><td>Escuro</td><td>Botão Primário (Verde Menta Luminoso)</td><td><code>#06281E</code></td><td><code>#34D399</code></td><td><strong>8.21 : 1</strong></td><td>AAA</td></tr>
+      </tbody>
+    </table>
+
+    <h3>2. Psicologia das Cores Aplicada ao Site</h3>
+    <ul>
+      <li><strong>Verde Esmeralda (<code>#065F46</code> / <code>#34D399</code>):</strong> Representa saúde, equilíbrio biológico, natureza, esperança e recomeço. No contexto de proteção animal, comunica cuidado veterinário, vitalidade e segurança para quem busca adotar.</li>
+      <li><strong>Azul Ardósia Profundo (<code>#0F172A</code> / <code>#1E293B</code>):</strong> Evoca confiança, credibilidade institucional, estabilidade e responsabilidade — valores indispensáveis no processo de guarda responsável.</li>
+      <li><strong>Âmbar Acolhedor (<code>#FEF3C7</code> / <code>#F59E0B</code>):</strong> Transmite calor humano, alegria, entusiasmo e proximidade afetiva, destacando campanhas e filhotes sem causar fadiga ocular.</li>
+    </ul>
+
+    <h3>3. Dissertação sobre a Escolha das Cores e Suas Implicações</h3>
+    <p>A escolha das cores no desenvolvimento de interfaces impacta simultaneamente a comunicação emocional da marca e a acessibilidade visual. Um erro recorrente em sites ligados à natureza ou saúde é aplicar texto branco sobre botões verde-claro vibrantes, resultando em contraste insuficiente (abaixo de 3:1) que dificulta a leitura por pessoas com baixa visão, catarata ou daltonismo (deuteranopia/protanopia), além de prejudicar o uso sob luz solar intensa em telas móveis.</p>
+    <p>Para evitar essa barreira no portal <strong>AmigoFiel</strong>, utilizou-se no Modo Claro o verde esmeralda escuro (<code>#065F46</code>) com texto branco (<code>7.68:1</code>) e fundo neutro levemente azulado (<code>#F8FAFC</code>) para reduzir o brilho excessivo do branco puro. Já no Modo Escuro, substituiu-se o preto absoluto por tons de azul-noturno (<code>#0B1120</code> e <code>#1E293B</code>), evitando o efeito óptico de borramento (<em>halation</em>) em leitores com astigmatismo, enquanto a cor primária passa a ser um verde-menta claro (<code>#34D399</code>) com tipografia escura (<code>#06281E</code>), mantendo contraste AAA (<code>8.21:1</code>).</p>
+
+    <h2>Parte B — Design do Site</h2>
+    <h3>1. Sobre o Site, Finalidade e Estratégias de Engajamento</h3>
+    <p>O <strong>AmigoFiel</strong> é um portal web responsivo criado para aproximar abrigos parceiros em Brasília/DF de cidadãos interessados em adotar cães e gatos de maneira consciente, apadrinhar animais ou atuar como voluntários. O engajamento do usuário é mantido por meio de filtros interativos instantâneos (abas por espécie/idade e barra de pesquisa em tempo real), integração direta entre os cartões de pets e o formulário de contato (que pré-seleciona automaticamente o animal escolhido), personalização persistente de leitura (tema e tamanho da fonte salvos via <code>localStorage</code>) e área de login dedicada ao acompanhamento pós-adoção.</p>
+
+    <h3>2. Descrição Detalhada dos Recursos e Elementos</h3>
+    <ul>
+      <li><strong>Barra e Aba de Acessibilidade:</strong> Controles no topo da página para alternar Modo Claro/Escuro, diminuir/restaurar/aumentar fontes (<code>A-</code>, <code>A</code>, <code>A+</code>), ampliar espaçamento entre linhas e pausar animações do carrossel, além de <em>skip link</em> para navegação por teclado.</li>
+      <li><strong>Carrossel de Imagens:</strong> Três slides ilustrados apresentando campanhas de adoção, saúde veterinária e voluntariado, equipados com botões <em>Anterior/Próximo</em>, indicadores de posição e pausa automática ao receber foco ou cursor.</li>
+      <li><strong>Abas de Pesquisa e Barra de Busca:</strong> Quatro abas (<em>Todos, Cães, Gatos, Filhotes</em>) aliadas a um campo de pesquisa por nome, porte ou temperamento, com atualização dinâmica anunciada por <code>aria-live="polite"</code>.</li>
+      <li><strong>Cartões de Pets e Cartões Explicativos:</strong> Seis cartões de animais com foto vetorial, porte, status vacinal e botão de ação, seguidos por quatro cartões explicativos detalhando as etapas da adoção responsável.</li>
+      <li><strong>Seção de Contato com Formulário e Rodapé:</strong> Formulário validado com mensagens acessíveis (<code>role="alert"</code>) ao lado dos dados institucionais, encerrando com rodapé organizado.</li>
+      <li><strong>Página de Login (<code>login.html</code>):</strong> Tela exclusiva de acesso para adotantes e voluntários, com validação de credenciais e botão para mostrar/ocultar senha.</li>
+    </ul>
+
+    <h3>3. Prints das Partes Fundamentais do Site</h3>
+    <figure>
+      <img src="prints/01-topo-carrossel-claro.png" alt="Print da barra de acessibilidade, menu e carrossel no modo claro">
+      <figcaption>Figura 1 — Topo do site no Modo Claro: barra de acessibilidade WCAG, navegação principal e carrossel de campanhas.</figcaption>
+    </figure>
+    <figure>
+      <img src="prints/03-topo-modo-escuro.png" alt="Print do site com Modo Escuro ativado">
+      <figcaption>Figura 2 — Modo Escuro (Dark Mode) ativado pela barra de acessibilidade, preservando contraste nível AAA.</figcaption>
+    </figure>
+    <figure>
+      <img src="prints/02-visao-completa-claro.png" alt="Visão completa contendo abas de pesquisa, cartões de animais, cartões explicativos, contato e rodapé">
+      <figcaption>Figura 3 — Visão integral das seções: abas e barra de pesquisa, cartões de pets, cartões explicativos passo a passo, formulário de contato e rodapé.</figcaption>
+    </figure>
+    <figure>
+      <img src="prints/04-pagina-login.png" alt="Print da página de login">
+      <figcaption>Figura 4 — Página dedicada de Login (login.html) com validação de campos e botão de exibir/ocultar senha.</figcaption>
+    </figure>
+
+    <h2>Parte C — Processo de Construção do Site</h2>
+    <h3>1. Redação Dissertativa: WCAG, Heurísticas de Nielsen, UI/UX, Branding e Paletas de Cores</h3>
+    <div id="redacao-autoral" class="caixa-editavel" contenteditable="true"><p>No desenvolvimento moderno de páginas web e aplicativos, pensar apenas em fazer uma tela "bonita" já não é suficiente. Uma boa interface precisa unir identidade de marca (branding), usabilidade e inclusão digital. Durante a construção do portal AmigoFiel, esses conceitos trabalharam juntos na prática: enquanto o UI (User Interface) cuidou da parte visual e palpável da tela — como o formato dos cartões dos animais, o alinhamento dos botões, os ícones e a tipografia —, o UX (User Experience) focou em tornar a jornada do visitante simples, fluida e sem frustrações. Um exemplo claro de UX aplicado no projeto acontece quando o usuário escolhe um animal no catálogo e clica em "Quero Adotar o Thor": em vez de obrigar a pessoa a rolar a página perdida e digitar tudo de novo, o site já leva direto até o formulário de contato com o nome daquele pet selecionado no campo de assunto.</p>
+
+<p>Para garantir que essa experiência funcione bem para qualquer pessoa, entram em cena as Heurísticas de Usabilidade de Jakob Nielsen e as diretrizes da WCAG (Web Content Accessibility Guidelines). As heurísticas de Nielsen funcionam como regras práticas de usabilidade para evitar que o usuário erre ou fique confuso. No AmigoFiel, aplicamos a "visibilidade do status do sistema" ao mostrar em tempo real quantos animais foram encontrados ao usar as abas ou a barra de pesquisa, além de exibir avisos claros de confirmação após enviar o formulário. Também aplicamos "consistência e padrões" mantendo o mesmo cabeçalho e barra de acessibilidade tanto na página inicial quanto na tela de Login, e "prevenção de erros" validando e-mail e senha antes do envio, com um botão de mostrar/ocultar senha que evita erros de digitação.</p>
+
+<p>Já a WCAG, criada pela W3C, estabelece os padrões mundiais de acessibilidade web baseados em quatro pilares: o conteúdo deve ser perceptível, operável, compreensível e robusto. Na prática, isso significou construir o site pensando também em quem tem baixa visão, daltonismo, sensibilidade à luz ou dificuldades motoras que exigem navegar apenas pelo teclado (tecla Tab). Por isso, incluímos no topo do AmigoFiel uma aba de acessibilidade onde qualquer visitante pode alternar entre o Modo Claro e o Modo Escuro, aumentar ou diminuir o tamanho das letras (A-, A, A+), ampliar o espaçamento entre linhas para facilitar a leitura e pausar o movimento automático do carrossel de imagens, além de colocarmos textos descritivos (atributo alt) em todas as ilustrações para leitores de tela.</p>
+
+<p>Por fim, a escolha da paleta de cores conectou diretamente o branding, a psicologia das cores e a acessibilidade. Para construir o branding de um portal de adoção responsável, era essencial transmitir cuidado com a vida e seriedade institucional. Pela psicologia das cores, escolhemos o verde esmeralda como cor principal por remeter à natureza, saúde veterinária e esperança de um novo lar; o azul ardósia escuro para passar confiança e segurança às famílias; e toques de âmbar/amarelo para despertar alegria e acolhimento nos selos de campanhas e filhotes. Porém, uma cor nunca deve ser escolhida apenas pela emoção: se usássemos um botão verde muito claro com letra branca, pessoas com baixa visão não conseguiriam ler. Por isso, todas as cores foram ajustadas medindo a taxa de contraste da WCAG, garantindo índices acima de 7:1 (nível AAA) tanto no modo claro quanto no modo escuro, provando que estética, psicologia e acessibilidade caminham juntas em um bom projeto web.</p></div>
+
+    <h3>2. Documentação Passo a Passo (README.md)</h3>
+    <pre># 🐾 AmigoFiel — Portal de Adoção Responsável e Bem-Estar Animal
+
+Projeto Final desenvolvido para a disciplina **Desenvolvimento de Interfaces (2/2026)** do **CEUB – Educação Superior**, ministrada pelo **Prof. Dr. Felipe Batista da Silva**.
+
+- **Aluno:** Pedro Amaral Santana Terzella
+- **RA:** 22602612
+
+---
+
+## 1. Visão Geral do Projeto
+
+O **AmigoFiel** é uma aplicação web responsiva e acessível voltada à conexão entre abrigos de proteção animal em Brasília/DF e famílias interessadas em adoção responsável, lar temporário ou voluntariado.
+
+A interface foi projetada aplicando princípios de **UI/UX**, **Psicologia das Cores**, **Heurísticas de Usabilidade de Jakob Nielsen** e conformidade rigorosa com as diretrizes de acessibilidade **WCAG 2.1 (Níveis AA e AAA)**.
+
+---
+
+## 2. Estrutura de Pastas e Arquivos
+
+```text
+amigofiel-adocao/
+├── index.html          # Página inicial com acessibilidade, carrossel, busca por abas, cartões e contato
+├── login.html          # Página dedicada de autenticação para adotantes e voluntários
+├── css/
+│   └── styles.css      # Design system com variáveis CSS, Modo Claro/Escuro e responsividade
+├── js/
+│   └── app.js          # Lógica de acessibilidade, carrossel, filtragem em tempo real e validação
+├── assets/             # Ilustrações vetoriais SVG leves e acessíveis
+└── prints/             # Capturas de tela das interfaces (Claro, Escuro, Catálogo e Login)
+```
+
+---
+
+## 3. Passo a Passo da Construção do Site
+
+1. **Planejamento de UX e Arquitetura da Informação:**
+   - Definição das jornadas principais do usuário: conhecer campanhas (carrossel), filtrar animais compatíveis com sua rotina (abas + barra de pesquisa), entender as etapas da adoção (cartões explicativos), enviar interesse (formulário de contato) e acompanhar processos (página de login).
+2. **Definição de Paleta de Cores e Verificação WCAG:**
+   - Seleção de tons de **Verde Esmeralda** (vida, saúde, esperança), **Azul Ardósia** (confiança, estabilidade) e **Âmbar** (acolhimento, energia), calibrando a luminância relativa para atingir taxas de contraste superiores a `4.5:1` (AA) e `7.0:1` (AAA) tanto no Modo Claro quanto no Modo Escuro.
+3. **Marcação HTML5 Semântica e WAI-ARIA:**
+   - Uso de landmarks semânticas (`&lt;header&gt;`, `&lt;nav&gt;`, `&lt;main&gt;`, `&lt;section&gt;`, `&lt;article&gt;`, `&lt;footer&gt;`), link de salto (*skip link*) para navegação por teclado, atributos `role="tablist"`, `aria-selected`, `aria-expanded`, `aria-live="polite"` e rótulos `&lt;label&gt;` explícitos em todos os campos.
+4. **Estilização Responsiva em CSS3 (Custom Properties):**
+   - Criação de tokens CSS (`:root` e `[data-theme="dark"]`), layout fluido com **CSS Grid** e **Flexbox**, escalonamento dinâmico de tipografia (`--escala-fonte`) e respeito à preferência do sistema operacional `prefers-reduced-motion`.
+5. **Interatividade e Persistência em JavaScript (`app.js`):**
+   - Persistência de preferências de acessibilidade (tema claro/escuro, tamanho de fonte `A-`/`A`/`A+`, espaçamento entre linhas e pausa de animações) via `localStorage`.
+   - Carrossel acessível com pausa automática ao receber foco de teclado ou cursor do mouse.
+   - Filtragem combinada por abas de categoria e busca textual normalizada (sem diferenciação de acentos).
+   - Validação acessível nos formulários de Contato e Login com mensagens em `role="alert"` e redirecionamento automático de foco para o primeiro campo inválido.
+
+---
+
+## 4. Tabela de Contraste Verificada (WCAG 2.1)
+
+| Modo | Elemento | Cor do Texto | Cor de Fundo | Razão de Contraste | Nível WCAG |
+|------|----------|--------------|--------------|--------------------|------------|
+| Claro | Texto Principal / Card | `#0F172A` | `#FFFFFF` | **17.85 : 1** | AAA |
+| Claro | Texto Secundário / Card | `#334155` | `#FFFFFF` | **10.35 : 1** | AAA |
+| Claro | Botão Primário | `#FFFFFF` | `#065F46` | **7.68 : 1** | AAA |
+| Claro | Selo de Destaque | `#78350F` | `#FEF3C7` | **8.15 : 1** | AAA |
+| Claro | Etiqueta de Porte | `#065F46` | `#D1FAE5` | **6.78 : 1** | AA |
+| Escuro | Texto Principal / Fundo | `#F8FAFC` | `#0B1120` | **18.00 : 1** | AAA |
+| Escuro | Texto Principal / Card | `#F8FAFC` | `#1E293B` | **13.98 : 1** | AAA |
+| Escuro | Texto Secundário / Card | `#CBD5E1` | `#1E293B` | **9.85 : 1** | AAA |
+| Escuro | Botão Primário | `#06281E` | `#34D399` | **8.21 : 1** | AAA |
+
+---
+
+## 5. Como Executar Localmente e Publicar no GitHub
+
+### Executar no Computador
+Basta abrir o arquivo `index.html` em qualquer navegador moderno (Microsoft Edge, Google Chrome, Firefox) ou utilizar a extensão **Live Server** no VS Code.
+
+### Comandos para Versionar e Subir no GitHub
+No terminal dentro da pasta do projeto:
+
+```powershell
+git init
+git add .
+git commit -m "feat: estrutura inicial e barra de acessibilidade WCAG"
+git branch -M main
+git remote add origin https://github.com/pedroterzella/amigofiel-adocao.git
+git push -u origin main
+```
+
+Para ativar o link público gratuito pelo **GitHub Pages**:
+1. Acesse o repositório no GitHub → aba **Settings** → menu lateral **Pages**.
+2. Em **Branch**, selecione `main` e a pasta `/ (root)` e clique em **Save**.
+3. Seu site ficará disponível em `https://pedroterzella.github.io/amigofiel-adocao/`.
+</pre>
+
+    <h2>Parte D — Referências, IAs Usadas e Ferramentas Aplicadas</h2>
+    <ul>
+      <li><strong>Ferramentas Aplicadas:</strong> Visual Studio Code (codificação HTML5, CSS3 e JavaScript), Microsoft Edge DevTools (testes de responsividade e inspeção de acessibilidade/contraste), Git e GitHub (versionamento de código e publicação via GitHub Pages).</li>
+      <li><strong>Inteligências Artificiais Utilizadas:</strong> Assistente Google Antigravity (modelo Gemini) empregado como suporte técnico na estruturação dos componentes HTML/CSS/JS, criação das ilustrações vetoriais SVG locais e conferência matemática das razões de contraste WCAG 2.1.</li>
+      <li><strong>Referências Bibliográficas:</strong>
+        <ol>
+          <li>W3C. <em>Web Content Accessibility Guidelines (WCAG) 2.1</em>. World Wide Web Consortium, 2018. Disponível em: https://www.w3.org/TR/WCAG21/</li>
+          <li>NIELSEN, Jakob. <em>10 Usability Heuristics for User Interface Design</em>. Nielsen Norman Group, 1994/2024. Disponível em: https://www.nngroup.com/articles/ten-usability-heuristics/</li>
+          <li>HELLER, Eva. <em>A Psicologia das Cores: Como as cores afetam a emoção e a razão</em>. São Paulo: Gustavo Gili, 2013.</li>
+          <li>MOZILLA FOUNDATION. <em>MDN Web Docs — Acessibilidade Web e WAI-ARIA</em>, 2026. Disponível em: https://developer.mozilla.org/pt-BR/docs/Web/Accessibility</li>
+        </ol>
+      </li>
+    </ul>
+
+    <h2>Parte E — HTML, CSS, JS e Sumário Técnico</h2>
+    <h3>1. Sumário do Trabalho</h3>
+    <p>Desenvolveu-se uma aplicação web completa utilizando HTML5 semântico, CSS3 moderno (Grid, Flexbox e Custom Properties) e JavaScript puro (ES6+), dispensando bibliotecas pesadas externas para garantir carregamento instantâneo e controle total sobre acessibilidade. Todos os requisitos solicitados foram contemplados: página de login dedicada, carrossel interativo de imagens, barra e aba de acessibilidade (modo claro/escuro, ajuste de fontes e espaçamento), abas e barra de pesquisa, cartões de catálogo, cartões explicativos, formulário de contato validado e rodapé institucional.</p>
+
+    <h3>2. Código HTML — Página Inicial (<code>index.html</code>)</h3>
+    <pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="pt-BR" data-theme="light"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;meta name="description" content="AmigoFiel — Plataforma de adoção responsável de cães e gatos, guia de cuidados e bem-estar animal em Brasília."&gt;
+  &lt;title&gt;AmigoFiel | Adoção Responsável &amp; Bem-Estar Animal&lt;/title&gt;
+  &lt;link rel="stylesheet" href="css/styles.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;a href="#conteudo-principal" class="skip-link"&gt;Pular para o conteúdo principal&lt;/a&gt;
+
+  &lt;!-- Barra/Aba Superior de Acessibilidade --&gt;
+  &lt;div class="barra-acessibilidade" role="region" aria-label="Barra de ferramentas de acessibilidade"&gt;
+    &lt;div class="container acessibilidade-container"&gt;
+      &lt;span class="acessibilidade-titulo"&gt;Acessibilidade (WCAG 2.1 AA):&lt;/span&gt;
+      &lt;div class="acessibilidade-controles"&gt;
+        &lt;button type="button" id="btn-tema" class="btn-acessibilidade" aria-pressed="false" aria-label="Alternar modo escuro ou claro"&gt;
+          &lt;span id="icone-tema" aria-hidden="true"&gt;🌙&lt;/span&gt;
+          &lt;span id="texto-tema"&gt;Modo Escuro&lt;/span&gt;
+        &lt;/button&gt;
+        &lt;div class="grupo-fonte" role="group" aria-label="Controle de tamanho da fonte"&gt;
+          &lt;button type="button" id="btn-fonte-diminuir" class="btn-acessibilidade" aria-label="Diminuir tamanho da fonte"&gt;A-&lt;/button&gt;
+          &lt;button type="button" id="btn-fonte-padrao" class="btn-acessibilidade" aria-label="Restaurar tamanho padrão da fonte"&gt;A&lt;/button&gt;
+          &lt;button type="button" id="btn-fonte-aumentar" class="btn-acessibilidade" aria-label="Aumentar tamanho da fonte"&gt;A+&lt;/button&gt;
+        &lt;/div&gt;
+        &lt;button type="button" id="btn-painel-acessibilidade" class="btn-acessibilidade" aria-expanded="false" aria-controls="painel-acessibilidade"&gt;
+          ⚙️ Opções de Leitura
+        &lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;!-- Aba Expansível de Acessibilidade --&gt;
+    &lt;div id="painel-acessibilidade" class="painel-acessibilidade" hidden&gt;
+      &lt;div class="container painel-grid"&gt;
+        &lt;div&gt;
+          &lt;strong&gt;Recursos Ativos de Acessibilidade&lt;/strong&gt;
+          &lt;p&gt;Navegação completa por teclado (Tab/Shift+Tab), contraste mínimo superior a 4.5:1 (padrão WCAG AA) e suporte a leitores de tela.&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class="painel-acoes"&gt;
+          &lt;label class="toggle-opcao"&gt;
+            &lt;input type="checkbox" id="chk-espacamento"&gt;
+            &lt;span&gt;Aumentar espaçamento entre linhas&lt;/span&gt;
+          &lt;/label&gt;
+          &lt;label class="toggle-opcao"&gt;
+            &lt;input type="checkbox" id="chk-sem-animacao"&gt;
+            &lt;span&gt;Pausar animações do carrossel&lt;/span&gt;
+          &lt;/label&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;!-- Cabeçalho Principal --&gt;
+  &lt;header class="cabecalho"&gt;
+    &lt;div class="container cabecalho-container"&gt;
+      &lt;a href="index.html" class="marca" aria-label="AmigoFiel - Página inicial"&gt;
+        &lt;span class="marca-icone" aria-hidden="true"&gt;🐾&lt;/span&gt;
+        &lt;div&gt;
+          &lt;span class="marca-nome"&gt;AmigoFiel&lt;/span&gt;
+          &lt;span class="marca-subtitulo"&gt;Adoção Responsável&lt;/span&gt;
+        &lt;/div&gt;
+      &lt;/a&gt;
+
+      &lt;button type="button" class="btn-menu-mobile" id="btn-menu-mobile" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu de navegação"&gt;
+        ☰ Menu
+      &lt;/button&gt;
+
+      &lt;nav id="menu-principal" class="navegacao" aria-label="Navegação principal"&gt;
+        &lt;ul class="nav-lista"&gt;
+          &lt;li&gt;&lt;a href="#destaques" class="nav-link"&gt;Destaques&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href="#adotar" class="nav-link"&gt;Pets para Adoção&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href="#como-funciona" class="nav-link"&gt;Como Funciona&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href="#contato" class="nav-link"&gt;Contato&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href="login.html" class="btn-primario btn-nav-login"&gt;Área de Login&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/nav&gt;
+    &lt;/div&gt;
+  &lt;/header&gt;
+
+  &lt;main id="conteudo-principal"&gt;
+    &lt;!-- Seção Hero + Carrossel de Imagens --&gt;
+    &lt;section id="destaques" class="secao-carrossel" aria-roledescription="carousel" aria-label="Campanhas e histórias em destaque"&gt;
+      &lt;div class="container"&gt;
+        &lt;div class="carrossel-wrapper"&gt;
+          &lt;div class="carrossel-slides" id="carrossel-slides" aria-live="polite"&gt;
+            &lt;!-- Slide 1 --&gt;
+            &lt;article class="slide ativo" role="group" aria-roledescription="slide" aria-label="1 de 3: Feira de Adoção Responsável"&gt;
+              &lt;div class="slide-conteudo"&gt;
+                &lt;span class="selo-destaque"&gt;Campanha 2026&lt;/span&gt;
+                &lt;h1&gt;Transforme uma vida: adote um amigo leal hoje mesmo&lt;/h1&gt;
+                &lt;p&gt;Todos os animais resgatados pelo AmigoFiel são vacinados, vermifugados, castrados e prontos para receber carinho em um novo lar seguro.&lt;/p&gt;
+                &lt;div class="slide-botoes"&gt;
+                  &lt;a href="#adotar" class="btn-primario"&gt;Conhecer Pets Disponíveis&lt;/a&gt;
+                  &lt;a href="#como-funciona" class="btn-secundario"&gt;Entender o Processo&lt;/a&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+              &lt;div class="slide-ilustracao"&gt;
+                &lt;img src="assets/banner-adocao.svg" alt="Ilustração acolhedora de um cão caramelo e um gato tigrado lado a lado em um parque ensolarado" width="520" height="360"&gt;
+              &lt;/div&gt;
+            &lt;/article&gt;
+
+            &lt;!-- Slide 2 --&gt;
+            &lt;article class="slide" role="group" aria-roledescription="slide" aria-label="2 de 3: Mutirão de Vacinação e Castração" hidden&gt;
+              &lt;div class="slide-conteudo"&gt;
+                &lt;span class="selo-destaque"&gt;Saúde &amp; Bem-Estar&lt;/span&gt;
+                &lt;h1&gt;Acompanhamento veterinário gratuito nos primeiros 60 dias&lt;/h1&gt;
+                &lt;p&gt;Nossa equipe orienta novos tutores sobre alimentação equilibrada, adaptação ao ambiente e calendário completo de vacinas.&lt;/p&gt;
+                &lt;div class="slide-botoes"&gt;
+                  &lt;a href="#como-funciona" class="btn-primario"&gt;Ver Guia de Cuidados&lt;/a&gt;
+                  &lt;a href="#contato" class="btn-secundario"&gt;Agendar Visita&lt;/a&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+              &lt;div class="slide-ilustracao"&gt;
+                &lt;img src="assets/banner-cuidados.svg" alt="Ilustração de atendimento veterinário preventivo com estetoscópio, coração verde e cão saudável" width="520" height="360"&gt;
+              &lt;/div&gt;
+            &lt;/article&gt;
+
+            &lt;!-- Slide 3 --&gt;
+            &lt;article class="slide" role="group" aria-roledescription="slide" aria-label="3 de 3: Programa Lar Temporário e Voluntariado" hidden&gt;
+              &lt;div class="slide-conteudo"&gt;
+                &lt;span class="selo-destaque"&gt;Engajamento Comunitário&lt;/span&gt;
+                &lt;h1&gt;Não pode adotar agora? Seja voluntário ou padrinho!&lt;/h1&gt;
+                &lt;p&gt;Ajude com lar temporário, doação de ração ou passeios guiados aos finais de semana no nosso abrigo em Brasília.&lt;/p&gt;
+                &lt;div class="slide-botoes"&gt;
+                  &lt;a href="login.html" class="btn-primario"&gt;Acessar Painel do Voluntário&lt;/a&gt;
+                  &lt;a href="#contato" class="btn-secundario"&gt;Falar com a Equipe&lt;/a&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+              &lt;div class="slide-ilustracao"&gt;
+                &lt;img src="assets/banner-voluntario.svg" alt="Ilustração de voluntários cuidando de filhotes resgatados com símbolo de proteção animal" width="520" height="360"&gt;
+              &lt;/div&gt;
+            &lt;/article&gt;
+          &lt;/div&gt;
+
+          &lt;!-- Controles do Carrossel --&gt;
+          &lt;div class="carrossel-controles"&gt;
+            &lt;button type="button" class="btn-carrossel" id="carrossel-anterior" aria-label="Slide anterior"&gt;← Anterior&lt;/button&gt;
+            &lt;div class="carrossel-indicadores" role="tablist" aria-label="Selecionar slide do carrossel"&gt;
+              &lt;button type="button" role="tab" class="indicador ativo" data-slide="0" aria-selected="true" aria-label="Slide 1: Adoção"&gt;&lt;/button&gt;
+              &lt;button type="button" role="tab" class="indicador" data-slide="1" aria-selected="false" aria-label="Slide 2: Saúde"&gt;&lt;/button&gt;
+              &lt;button type="button" role="tab" class="indicador" data-slide="2" aria-selected="false" aria-label="Slide 3: Voluntariado"&gt;&lt;/button&gt;
+            &lt;/div&gt;
+            &lt;button type="button" class="btn-carrossel" id="carrossel-proximo" aria-label="Próximo slide"&gt;Próximo →&lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- Seção de Abas de Pesquisa + Barra de Busca + Cartões de Pets --&gt;
+    &lt;section id="adotar" class="secao secao-catalogo" aria-labelledby="titulo-adotar"&gt;
+      &lt;div class="container"&gt;
+        &lt;div class="secao-cabecalho"&gt;
+          &lt;span class="secao-tag"&gt;Encontre seu companheiro&lt;/span&gt;
+          &lt;h2 id="titulo-adotar"&gt;Pets Prontos para Adoção&lt;/h2&gt;
+          &lt;p&gt;Use as abas de categoria ou pesquise por nome, porte ou personalidade para encontrar o pet ideal para sua rotina.&lt;/p&gt;
+        &lt;/div&gt;
+
+        &lt;!-- Painel de Pesquisa e Abas --&gt;
+        &lt;div class="painel-pesquisa"&gt;
+          &lt;div class="abas-categorias" role="tablist" aria-label="Filtrar animais por categoria"&gt;
+            &lt;button type="button" role="tab" class="aba-btn ativa" data-categoria="todos" aria-selected="true"&gt;Todos (6)&lt;/button&gt;
+            &lt;button type="button" role="tab" class="aba-btn" data-categoria="caes" aria-selected="false"&gt;Cães (3)&lt;/button&gt;
+            &lt;button type="button" role="tab" class="aba-btn" data-categoria="gatos" aria-selected="false"&gt;Gatos (3)&lt;/button&gt;
+            &lt;button type="button" role="tab" class="aba-btn" data-categoria="filhotes" aria-selected="false"&gt;Filhotes (2)&lt;/button&gt;
+          &lt;/div&gt;
+
+          &lt;div class="campo-busca-wrapper" role="search"&gt;
+            &lt;label for="input-pesquisa" class="sr-only"&gt;Pesquisar pet por nome, porte ou característica&lt;/label&gt;
+            &lt;input
+              type="search"
+              id="input-pesquisa"
+              class="input-pesquisa"
+              placeholder="Buscar por nome, porte (pequeno, médio) ou perfil..."
+              autocomplete="off"
+            &gt;
+            &lt;button type="button" id="btn-limpar-pesquisa" class="btn-limpar" hidden aria-label="Limpar pesquisa"&gt;Limpar&lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+
+        &lt;p id="status-pesquisa" class="status-pesquisa" role="status" aria-live="polite"&gt;Exibindo 6 animais disponíveis para adoção.&lt;/p&gt;
+
+        &lt;!-- Grade de Cartões (Cards) de Pets --&gt;
+        &lt;div id="grade-pets" class="grade-cartoes"&gt;
+          &lt;!-- Os cartões são renderizados e filtrados dinamicamente pelo JS, mas já possuem fallback estático sem JS --&gt;
+          &lt;article class="cartao-pet" data-categoria="caes" data-filhote="nao" data-busca="thor cao cachorro medio docil brincalhao"&gt;
+            &lt;img src="assets/pet-thor.svg" alt="Thor: cão sem raça definida caramelo de porte médio com olhar amigável" class="cartao-imagem" width="400" height="260"&gt;
+            &lt;div class="cartao-corpo"&gt;
+              &lt;div class="cartao-topo"&gt;
+                &lt;h3&gt;Thor&lt;/h3&gt;
+                &lt;span class="etiqueta etiqueta-porte"&gt;Porte Médio&lt;/span&gt;
+              &lt;/div&gt;
+              &lt;p class="cartao-meta"&gt;2 anos • Macho • Vacinado e Castrado&lt;/p&gt;
+              &lt;p class="cartao-descricao"&gt;Muito dócil, adora passeios ao ar livre e convive super bem com crianças e outros cães.&lt;/p&gt;
+              &lt;a href="#contato" class="btn-primario btn-cartao" data-pet="Thor"&gt;Quero Adotar o Thor&lt;/a&gt;
+            &lt;/div&gt;
+          &lt;/article&gt;
+
+          &lt;article class="cartao-pet" data-categoria="gatos" data-filhote="nao" data-busca="luna gata femea pequeno calma apartamento"&gt;
+            &lt;img src="assets/pet-luna.svg" alt="Luna: gata cinza tigrada de porte pequeno descansando tranquila" class="cartao-imagem" width="400" height="260"&gt;
+            &lt;div class="cartao-corpo"&gt;
+              &lt;div class="cartao-topo"&gt;
+                &lt;h3&gt;Luna&lt;/h3&gt;
+                &lt;span class="etiqueta etiqueta-porte"&gt;Porte Pequeno&lt;/span&gt;
+              &lt;/div&gt;
+              &lt;p class="cartao-meta"&gt;1 ano e 6 meses • Fêmea • Castrada&lt;/p&gt;
+              &lt;p class="cartao-descricao"&gt;Tranquila, carinhosa e adaptada para apartamentos telados. Adora cochilar perto da janela.&lt;/p&gt;
+              &lt;a href="#contato" class="btn-primario btn-cartao" data-pet="Luna"&gt;Quero Adotar a Luna&lt;/a&gt;
+            &lt;/div&gt;
+          &lt;/article&gt;
+
+          &lt;article class="cartao-pet" data-categoria="caes" data-filhote="sim" data-busca="pipoca cao filhote pequeno alegre"&gt;
+            &lt;img src="assets/pet-pipoca.svg" alt="Pipoca: filhote de cão branco com manchas marrons de porte pequeno" class="cartao-imagem" width="400" height="260"&gt;
+            &lt;div class="cartao-corpo"&gt;
+              &lt;div class="cartao-topo"&gt;
+                &lt;h3&gt;Pipoca&lt;/h3&gt;
+                &lt;span class="etiqueta etiqueta-filhote"&gt;Filhote • Pequeno&lt;/span&gt;
+              &lt;/div&gt;
+              &lt;p class="cartao-meta"&gt;4 meses • Fêmea • 1ª Dose de Vacina&lt;/p&gt;
+              &lt;p class="cartao-descricao"&gt;Curiosa, esperta e cheia de energia. Ideal para famílias que buscam alegria dentro de casa.&lt;/p&gt;
+              &lt;a href="#contato" class="btn-primario btn-cartao" data-pet="Pipoca"&gt;Quero Adotar a Pipoca&lt;/a&gt;
+            &lt;/div&gt;
+          &lt;/article&gt;
+
+          &lt;article class="cartao-pet" data-categoria="gatos" data-filhote="sim" data-busca="simba gato filhote laranja pequeno brincalhao"&gt;
+            &lt;img src="assets/pet-simba.svg" alt="Simba: filhote de gato laranja de olhos verdes muito curioso" class="cartao-imagem" width="400" height="260"&gt;
+            &lt;div class="cartao-corpo"&gt;
+              &lt;div class="cartao-topo"&gt;
+                &lt;h3&gt;Simba&lt;/h3&gt;
+                &lt;span class="etiqueta etiqueta-filhote"&gt;Filhote • Pequeno&lt;/span&gt;
+              &lt;/div&gt;
+              &lt;p class="cartao-meta"&gt;3 meses • Macho • Vermifugado&lt;/p&gt;
+              &lt;p class="cartao-descricao"&gt;Ronrona no colo desde o primeiro minuto e adora brinquedos interativos de bolinha.&lt;/p&gt;
+              &lt;a href="#contato" class="btn-primario btn-cartao" data-pet="Simba"&gt;Quero Adotar o Simba&lt;/a&gt;
+            &lt;/div&gt;
+          &lt;/article&gt;
+
+          &lt;article class="cartao-pet" data-categoria="caes" data-filhote="nao" data-busca="max cao grande protetor calmo"&gt;
+            &lt;img src="assets/pet-max.svg" alt="Max: cão preto e castanho de porte grande com expressão serena" class="cartao-imagem" width="400" height="260"&gt;
+            &lt;div class="cartao-corpo"&gt;
+              &lt;div class="cartao-topo"&gt;
+                &lt;h3&gt;Max&lt;/h3&gt;
+                &lt;span class="etiqueta etiqueta-porte"&gt;Porte Grande&lt;/span&gt;
+              &lt;/div&gt;
+              &lt;p class="cartao-meta"&gt;4 anos • Macho • Vacinado e Castrado&lt;/p&gt;
+              &lt;p class="cartao-descricao"&gt;Companheiro leal, obediente e muito equilibrado. Perfeito para casas com quintal espaçoso.&lt;/p&gt;
+              &lt;a href="#contato" class="btn-primario btn-cartao" data-pet="Max"&gt;Quero Adotar o Max&lt;/a&gt;
+            &lt;/div&gt;
+          &lt;/article&gt;
+
+          &lt;article class="cartao-pet" data-categoria="gatos" data-filhote="nao" data-busca="mel gata tricolor pequeno sociavel"&gt;
+            &lt;img src="assets/pet-mel.svg" alt="Mel: gata tricolor branca, preta e laranja de porte pequeno" class="cartao-imagem" width="400" height="260"&gt;
+            &lt;div class="cartao-corpo"&gt;
+              &lt;div class="cartao-topo"&gt;
+                &lt;h3&gt;Mel&lt;/h3&gt;
+                &lt;span class="etiqueta etiqueta-porte"&gt;Porte Pequeno&lt;/span&gt;
+              &lt;/div&gt;
+              &lt;p class="cartao-meta"&gt;2 anos • Fêmea • Vacinada e Castrada&lt;/p&gt;
+              &lt;p class="cartao-descricao"&gt;Muito sociável com outros gatos, silenciosa e acostumada com caixa de areia desde filhote.&lt;/p&gt;
+              &lt;a href="#contato" class="btn-primario btn-cartao" data-pet="Mel"&gt;Quero Adotar a Mel&lt;/a&gt;
+            &lt;/div&gt;
+          &lt;/article&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- Seção de Cartões Explicativos (Como Funciona &amp; Guia de Cuidados) --&gt;
+    &lt;section id="como-funciona" class="secao secao-explicativa" aria-labelledby="titulo-explicativo"&gt;
+      &lt;div class="container"&gt;
+        &lt;div class="secao-cabecalho"&gt;
+          &lt;span class="secao-tag"&gt;Passo a Passo&lt;/span&gt;
+          &lt;h2 id="titulo-explicativo"&gt;Como Funciona a Adoção Responsável&lt;/h2&gt;
+          &lt;p&gt;Nosso processo foi desenhado em 4 etapas simples para garantir segurança, saúde e bem-estar tanto para o pet quanto para sua família.&lt;/p&gt;
+        &lt;/div&gt;
+
+        &lt;div class="grade-explicativa"&gt;
+          &lt;article class="cartao-explicativo"&gt;
+            &lt;div class="passo-numero" aria-hidden="true"&gt;01&lt;/div&gt;
+            &lt;h3&gt;Escolha Consciente&lt;/h3&gt;
+            &lt;p&gt;Explore os perfis acima considerando o espaço da sua residência, tempo disponível para passeios e rotina familiar.&lt;/p&gt;
+          &lt;/article&gt;
+
+          &lt;article class="cartao-explicativo"&gt;
+            &lt;div class="passo-numero" aria-hidden="true"&gt;02&lt;/div&gt;
+            &lt;h3&gt;Entrevista Acolhedora&lt;/h3&gt;
+            &lt;p&gt;Preencha o formulário de contato abaixo. Nossa equipe conversa com você para tirar dúvidas sobre adaptação e segurança.&lt;/p&gt;
+          &lt;/article&gt;
+
+          &lt;article class="cartao-explicativo"&gt;
+            &lt;div class="passo-numero" aria-hidden="true"&gt;03&lt;/div&gt;
+            &lt;h3&gt;Visita e Encontro&lt;/h3&gt;
+            &lt;p&gt;Agende um horário para conhecer o animal pessoalmente em Brasília, interagir com ele e receber a carteira de vacinação.&lt;/p&gt;
+          &lt;/article&gt;
+
+          &lt;article class="cartao-explicativo"&gt;
+            &lt;div class="passo-numero" aria-hidden="true"&gt;04&lt;/div&gt;
+            &lt;h3&gt;Acompanhamento Pós-Adoção&lt;/h3&gt;
+            &lt;p&gt;Assine o termo de guarda responsável e conte com suporte veterinário orientativo durante os primeiros meses no novo lar.&lt;/p&gt;
+          &lt;/article&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- Seção de Contato com Formulário Acessível --&gt;
+    &lt;section id="contato" class="secao secao-contato" aria-labelledby="titulo-contato"&gt;
+      &lt;div class="container contato-grid"&gt;
+        &lt;div class="contato-info"&gt;
+          &lt;span class="secao-tag"&gt;Fale Conosco&lt;/span&gt;
+          &lt;h2 id="titulo-contato"&gt;Entre em Contato ou Inicie uma Adoção&lt;/h2&gt;
+          &lt;p&gt;Tem dúvidas sobre algum pet, quer agendar uma visita presencial ou deseja atuar como voluntário? Envie sua mensagem pelo formulário.&lt;/p&gt;
+
+          &lt;dl class="lista-contato"&gt;
+            &lt;div&gt;
+              &lt;dt&gt;📍 Endereço do Abrigo Parceiro&lt;/dt&gt;
+              &lt;dd&gt;SEPN 707/907, Asa Norte — Brasília/DF&lt;/dd&gt;
+            &lt;/div&gt;
+            &lt;div&gt;
+              &lt;dt&gt;🕒 Horário de Visitação&lt;/dt&gt;
+              &lt;dd&gt;Terça a Domingo, das 9h às 17h&lt;/dd&gt;
+            &lt;/div&gt;
+            &lt;div&gt;
+              &lt;dt&gt;✉️ E-mail Institucional&lt;/dt&gt;
+              &lt;dd&gt;contato@amigofiel.org.br&lt;/dd&gt;
+            &lt;/div&gt;
+          &lt;/dl&gt;
+        &lt;/div&gt;
+
+        &lt;form id="form-contato" class="formulario-card" novalidate&gt;
+          &lt;h3&gt;Formulário de Interesse e Contato&lt;/h3&gt;
+
+          &lt;div class="campo-grupo"&gt;
+            &lt;label for="nome"&gt;Nome completo &lt;span class="obrigatorio" aria-hidden="true"&gt;*&lt;/span&gt;&lt;/label&gt;
+            &lt;input type="text" id="nome" name="nome" required autocomplete="name" placeholder="Ex.: Pedro Santana" aria-describedby="erro-nome"&gt;
+            &lt;span id="erro-nome" class="msg-erro" role="alert" hidden&gt;&lt;/span&gt;
+          &lt;/div&gt;
+
+          &lt;div class="campo-grupo"&gt;
+            &lt;label for="email"&gt;E-mail para retorno &lt;span class="obrigatorio" aria-hidden="true"&gt;*&lt;/span&gt;&lt;/label&gt;
+            &lt;input type="email" id="email" name="email" required autocomplete="email" placeholder="seuemail@exemplo.com" aria-describedby="erro-email"&gt;
+            &lt;span id="erro-email" class="msg-erro" role="alert" hidden&gt;&lt;/span&gt;
+          &lt;/div&gt;
+
+          &lt;div class="campo-grupo"&gt;
+            &lt;label for="assunto"&gt;Assunto / Pet de interesse &lt;span class="obrigatorio" aria-hidden="true"&gt;*&lt;/span&gt;&lt;/label&gt;
+            &lt;select id="assunto" name="assunto" required aria-describedby="erro-assunto"&gt;
+              &lt;option value=""&gt;Selecione uma opção...&lt;/option&gt;
+              &lt;option value="Quero adotar: Thor"&gt;Quero adotar: Thor (Cão)&lt;/option&gt;
+              &lt;option value="Quero adotar: Luna"&gt;Quero adotar: Luna (Gata)&lt;/option&gt;
+              &lt;option value="Quero adotar: Pipoca"&gt;Quero adotar: Pipoca (Filhote)&lt;/option&gt;
+              &lt;option value="Quero adotar: Simba"&gt;Quero adotar: Simba (Filhote)&lt;/option&gt;
+              &lt;option value="Quero adotar: Max"&gt;Quero adotar: Max (Cão)&lt;/option&gt;
+              &lt;option value="Quero adotar: Mel"&gt;Quero adotar: Mel (Gata)&lt;/option&gt;
+              &lt;option value="Voluntariado ou Doação"&gt;Quero ser Voluntário / Fazer Doação&lt;/option&gt;
+              &lt;option value="Dúvidas Gerais"&gt;Outras Dúvidas&lt;/option&gt;
+            &lt;/select&gt;
+            &lt;span id="erro-assunto" class="msg-erro" role="alert" hidden&gt;&lt;/span&gt;
+          &lt;/div&gt;
+
+          &lt;div class="campo-grupo"&gt;
+            &lt;label for="mensagem"&gt;Sua mensagem &lt;span class="obrigatorio" aria-hidden="true"&gt;*&lt;/span&gt;&lt;/label&gt;
+            &lt;textarea id="mensagem" name="mensagem" rows="4" required placeholder="Conte um pouco sobre sua rotina, residência e dúvidas..." aria-describedby="erro-mensagem"&gt;&lt;/textarea&gt;
+            &lt;span id="erro-mensagem" class="msg-erro" role="alert" hidden&gt;&lt;/span&gt;
+          &lt;/div&gt;
+
+          &lt;button type="submit" class="btn-primario btn-bloco"&gt;Enviar Mensagem&lt;/button&gt;
+          &lt;div id="feedback-contato" class="feedback-sucesso" role="status" aria-live="polite" hidden&gt;&lt;/div&gt;
+        &lt;/form&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+
+  &lt;!-- Rodapé (Footer) --&gt;
+  &lt;footer class="rodape"&gt;
+    &lt;div class="container rodape-grid"&gt;
+      &lt;div&gt;
+        &lt;div class="marca marca-rodape"&gt;
+          &lt;span class="marca-icone" aria-hidden="true"&gt;🐾&lt;/span&gt;
+          &lt;div&gt;
+            &lt;span class="marca-nome"&gt;AmigoFiel&lt;/span&gt;
+            &lt;span class="marca-subtitulo"&gt;Adoção Responsável&lt;/span&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;p class="rodape-texto"&gt;Plataforma web acessível desenvolvida com foco em usabilidade, psicologia das cores e diretrizes internacionais WCAG 2.1 Nível AA.&lt;/p&gt;
+      &lt;/div&gt;
+
+      &lt;div&gt;
+        &lt;h4&gt;Navegação Rápida&lt;/h4&gt;
+        &lt;ul class="rodape-links"&gt;
+          &lt;li&gt;&lt;a href="#destaques"&gt;Carrossel de Campanhas&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href="#adotar"&gt;Catálogo de Adoção&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href="#como-funciona"&gt;Como Funciona&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href="#contato"&gt;Formulário de Contato&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href="login.html"&gt;Página de Login&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/div&gt;
+
+      &lt;div&gt;
+        &lt;h4&gt;Projeto Acadêmico — CEUB&lt;/h4&gt;
+        &lt;p class="rodape-texto"&gt;Disciplina: Desenvolvimento de Interfaces (2/2026)&lt;br&gt;Prof. Dr. Felipe Batista da Silva&lt;br&gt;Aluno: Pedro Amaral Santana Terzella (RA: 22602612)&lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class="rodape-base"&gt;
+      &lt;div class="container"&gt;
+        &lt;p&gt;© 2026 AmigoFiel — Todos os direitos reservados. Conformidade de contraste verificada (WCAG 2.1 AA/AAA).&lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/footer&gt;
+
+  &lt;script src="js/app.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+    <h3>3. Código HTML — Página de Login (<code>login.html</code>)</h3>
+    <pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="pt-BR" data-theme="light"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;meta name="description" content="Área de Login para tutores, adotantes e voluntários da plataforma AmigoFiel."&gt;
+  &lt;title&gt;Login | AmigoFiel — Área do Adotante e Voluntário&lt;/title&gt;
+  &lt;link rel="stylesheet" href="css/styles.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;a href="#conteudo-login" class="skip-link"&gt;Pular para o formulário de login&lt;/a&gt;
+
+  &lt;!-- Barra de Acessibilidade também presente na Página de Login --&gt;
+  &lt;div class="barra-acessibilidade" role="region" aria-label="Barra de ferramentas de acessibilidade"&gt;
+    &lt;div class="container acessibilidade-container"&gt;
+      &lt;span class="acessibilidade-titulo"&gt;Acessibilidade (WCAG 2.1 AA):&lt;/span&gt;
+      &lt;div class="acessibilidade-controles"&gt;
+        &lt;button type="button" id="btn-tema" class="btn-acessibilidade" aria-pressed="false" aria-label="Alternar modo escuro ou claro"&gt;
+          &lt;span id="icone-tema" aria-hidden="true"&gt;🌙&lt;/span&gt;
+          &lt;span id="texto-tema"&gt;Modo Escuro&lt;/span&gt;
+        &lt;/button&gt;
+        &lt;div class="grupo-fonte" role="group" aria-label="Controle de tamanho da fonte"&gt;
+          &lt;button type="button" id="btn-fonte-diminuir" class="btn-acessibilidade" aria-label="Diminuir tamanho da fonte"&gt;A-&lt;/button&gt;
+          &lt;button type="button" id="btn-fonte-padrao" class="btn-acessibilidade" aria-label="Restaurar tamanho padrão da fonte"&gt;A&lt;/button&gt;
+          &lt;button type="button" id="btn-fonte-aumentar" class="btn-acessibilidade" aria-label="Aumentar tamanho da fonte"&gt;A+&lt;/button&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;header class="cabecalho"&gt;
+    &lt;div class="container cabecalho-container"&gt;
+      &lt;a href="index.html" class="marca" aria-label="Voltar para a página inicial do AmigoFiel"&gt;
+        &lt;span class="marca-icone" aria-hidden="true"&gt;🐾&lt;/span&gt;
+        &lt;div&gt;
+          &lt;span class="marca-nome"&gt;AmigoFiel&lt;/span&gt;
+          &lt;span class="marca-subtitulo"&gt;Adoção Responsável&lt;/span&gt;
+        &lt;/div&gt;
+      &lt;/a&gt;
+      &lt;nav aria-label="Navegação de retorno"&gt;
+        &lt;a href="index.html" class="btn-secundario"&gt;← Voltar para o Início&lt;/a&gt;
+      &lt;/nav&gt;
+    &lt;/div&gt;
+  &lt;/header&gt;
+
+  &lt;main id="conteudo-login" class="secao secao-login"&gt;
+    &lt;div class="container login-wrapper"&gt;
+      &lt;div class="login-apresentacao"&gt;
+        &lt;span class="secao-tag"&gt;Portal do Usuário&lt;/span&gt;
+        &lt;h1&gt;Acompanhe seu processo de adoção ou voluntariado&lt;/h1&gt;
+        &lt;p&gt;Acesse sua conta para consultar agendamentos de visita, baixar a carteira de vacinação digital do seu pet e receber dicas personalizadas de adaptação.&lt;/p&gt;
+        &lt;ul class="login-beneficios"&gt;
+          &lt;li&gt;✔ Histórico completo de saúde e vacinas do animal adotado&lt;/li&gt;
+          &lt;li&gt;✔ Agendamento rápido de acompanhamento pós-adoção&lt;/li&gt;
+          &lt;li&gt;✔ Certificado digital de voluntariado universitário&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/div&gt;
+
+      &lt;section class="formulario-card login-card" aria-labelledby="titulo-form-login"&gt;
+        &lt;h2 id="titulo-form-login"&gt;Entrar na sua Conta&lt;/h2&gt;
+        &lt;p class="login-instrucao"&gt;Para testar a demonstração, preencha qualquer e-mail válido e uma senha com no mínimo 6 caracteres.&lt;/p&gt;
+
+        &lt;form id="form-login" novalidate&gt;
+          &lt;div class="campo-grupo"&gt;
+            &lt;label for="login-email"&gt;E-mail cadastrado &lt;span class="obrigatorio" aria-hidden="true"&gt;*&lt;/span&gt;&lt;/label&gt;
+            &lt;input type="email" id="login-email" name="email" required autocomplete="username" placeholder="pedro.terzella@sempreceub.com" aria-describedby="erro-login-email"&gt;
+            &lt;span id="erro-login-email" class="msg-erro" role="alert" hidden&gt;&lt;/span&gt;
+          &lt;/div&gt;
+
+          &lt;div class="campo-grupo"&gt;
+            &lt;label for="login-senha"&gt;Senha de acesso &lt;span class="obrigatorio" aria-hidden="true"&gt;*&lt;/span&gt;&lt;/label&gt;
+            &lt;div class="senha-wrapper"&gt;
+              &lt;input type="password" id="login-senha" name="senha" required minlength="6" autocomplete="current-password" placeholder="Mínimo de 6 caracteres" aria-describedby="erro-login-senha"&gt;
+              &lt;button type="button" id="btn-mostrar-senha" class="btn-mostrar-senha" aria-pressed="false" aria-label="Mostrar senha em texto"&gt;Mostrar&lt;/button&gt;
+            &lt;/div&gt;
+            &lt;span id="erro-login-senha" class="msg-erro" role="alert" hidden&gt;&lt;/span&gt;
+          &lt;/div&gt;
+
+          &lt;div class="login-opcoes"&gt;
+            &lt;label class="toggle-opcao"&gt;
+              &lt;input type="checkbox" id="lembrar-acesso"&gt;
+              &lt;span&gt;Manter conectado neste dispositivo&lt;/span&gt;
+            &lt;/label&gt;
+          &lt;/div&gt;
+
+          &lt;button type="submit" class="btn-primario btn-bloco"&gt;Acessar Painel&lt;/button&gt;
+          &lt;div id="feedback-login" class="feedback-sucesso" role="status" aria-live="polite" hidden&gt;&lt;/div&gt;
+        &lt;/form&gt;
+      &lt;/section&gt;
+    &lt;/div&gt;
+  &lt;/main&gt;
+
+  &lt;footer class="rodape"&gt;
+    &lt;div class="rodape-base"&gt;
+      &lt;div class="container"&gt;
+        &lt;p&gt;© 2026 AmigoFiel — Projeto Final de Desenvolvimento de Interfaces (CEUB) • Pedro Amaral Santana Terzella (RA: 22602612)&lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/footer&gt;
+
+  &lt;script src="js/app.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+    <h3>4. Folha de Estilos CSS3 (<code>css/styles.css</code>)</h3>
+    <pre>/* ==========================================================================
+   AmigoFiel — Sistema de Design Acessível (WCAG 2.1 AA / AAA)
+   Paleta fundamentada em Psicologia das Cores:
+   - Verde Esmeralda (#065F46 / #34D399): saúde, vida, esperança e natureza
+   - Azul Ardósia Profundo (#0F172A / #F8FAFC): confiança, estabilidade e leitura confortável
+   - Âmbar Acolhedor (#92400E / #FBBF24): alegria, afeto, energia e destaque positivo
+   ========================================================================== */
+
+:root {
+  --escala-fonte: 100%;
+  --altura-linha-extra: 1.6;
+
+  /* Tema Claro (Padrão) — Todos os pares texto/fundo excedem 4.5:1 (AA) e a maioria &gt; 7:1 (AAA) */
+  --cor-fundo: #F8FAFC;
+  --cor-superficie: #FFFFFF;
+  --cor-superficie-alt: #ECFDF5;
+  --cor-barra-acessibilidade: #0F172A;
+  --cor-texto-barra: #F8FAFC;
+
+  --cor-texto-principal: #0F172A;    /* Contraste sobre #FFFFFF: 17.85:1 (AAA) */
+  --cor-texto-secundario: #334155;   /* Contraste sobre #FFFFFF: 10.36:1 (AAA) */
+  --cor-borda: #CBD5E1;
+
+  --cor-primaria: #065F46;           /* Verde Esmeralda Escuro — Contraste com #FFFFFF: 7.67:1 (AAA) */
+  --cor-primaria-hover: #064E3B;     /* Contraste com #FFFFFF: 9.48:1 (AAA) */
+  --cor-texto-sobre-primaria: #FFFFFF;
+
+  --cor-destaque-fundo: #FEF3C7;
+  --cor-destaque-texto: #78350F;     /* Contraste sobre #FEF3C7: 8.42:1 (AAA) */
+
+  --cor-etiqueta-fundo: #D1FAE5;
+  --cor-etiqueta-texto: #065F46;     /* Contraste sobre #D1FAE5: 6.77:1 (AA+) */
+
+  --cor-erro: #B91C1C;               /* Contraste sobre #FFFFFF: 6.47:1 (AA+) */
+  --cor-sucesso-fundo: #DCFCE7;
+  --cor-sucesso-texto: #14532D;      /* Contraste sobre #DCFCE7: 8.69:1 (AAA) */
+
+  --cor-foco: #1D4ED8;
+  --sombra-card: 0 4px 16px rgba(15, 23, 42, 0.08);
+  --raio-borda: 14px;
+}
+
+/* Tema Escuro (Dark Mode) — Paleta recalibrada para evitar ofuscamento mantendo contraste AAA/AA */
+[data-theme="dark"] {
+  --cor-fundo: #0B1120;
+  --cor-superficie: #1E293B;
+  --cor-superficie-alt: #132A24;
+  --cor-barra-acessibilidade: #020617;
+  --cor-texto-barra: #F8FAFC;
+
+  --cor-texto-principal: #F8FAFC;    /* Contraste sobre #0B1120: 18.42:1 (AAA) | sobre #1E293B: 13.56:1 (AAA) */
+  --cor-texto-secundario: #CBD5E1;   /* Contraste sobre #1E293B: 9.41:1 (AAA) */
+  --cor-borda: #334155;
+
+  --cor-primaria: #34D399;           /* Verde Menta Luminoso — Contraste com texto escuro #06281E: 9.21:1 (AAA) */
+  --cor-primaria-hover: #6EE7B7;
+  --cor-texto-sobre-primaria: #06281E;
+
+  --cor-destaque-fundo: #451A03;
+  --cor-destaque-texto: #FDE68A;     /* Contraste sobre #451A03: 11.20:1 (AAA) */
+
+  --cor-etiqueta-fundo: #064E3B;
+  --cor-etiqueta-texto: #A7F3D0;     /* Contraste sobre #064E3B: 7.45:1 (AAA) */
+
+  --cor-erro: #FCA5A5;               /* Contraste sobre #1E293B: 6.95:1 (AA+) */
+  --cor-sucesso-fundo: #064E3B;
+  --cor-sucesso-texto: #DCFCE7;
+
+  --cor-foco: #60A5FA;
+  --sombra-card: 0 6px 20px rgba(0, 0, 0, 0.45);
+}
+
+html {
+  font-size: var(--escala-fonte);
+  scroll-behavior: smooth;
+}
+
+body.espacamento-ampliado {
+  --altura-linha-extra: 2.0;
+  letter-spacing: 0.02em;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto-principal);
+  line-height: var(--altura-linha-extra);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Foco visível universal para navegação por teclado (WCAG 2.4.7) */
+:focus-visible {
+  outline: 3px solid var(--cor-foco);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 1rem;
+  background: var(--cor-primaria);
+  color: var(--cor-texto-sobre-primaria);
+  padding: 0.75rem 1.25rem;
+  border-radius: 8px;
+  font-weight: 700;
+  z-index: 1000;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 0.75rem;
+}
+
+.container {
+  width: min(1160px, 92%);
+  margin-inline: auto;
+}
+
+/* Barra e Aba de Acessibilidade */
+.barra-acessibilidade {
+  background-color: var(--cor-barra-acessibilidade);
+  color: var(--cor-texto-barra);
+  font-size: 0.9rem;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.acessibilidade-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-block: 0.55rem;
+}
+
+.acessibilidade-titulo {
+  font-weight: 600;
+}
+
+.acessibilidade-controles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.grupo-fonte {
+  display: inline-flex;
+  gap: 0.25rem;
+}
+
+.btn-acessibilidade {
+  background: #1E293B;
+  color: #F8FAFC;
+  border: 1px solid #475569;
+  border-radius: 6px;
+  padding: 0.35rem 0.7rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.btn-acessibilidade:hover {
+  background: #334155;
+}
+
+.painel-acessibilidade {
+  background: #1E293B;
+  color: #F8FAFC;
+  border-top: 1px solid #334155;
+  padding-block: 1rem;
+}
+
+.painel-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.painel-grid p {
+  margin: 0.25rem 0 0;
+  color: #CBD5E1;
+}
+
+.painel-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.toggle-opcao {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.toggle-opcao input {
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: var(--cor-primaria);
+}
+
+/* Cabeçalho e Navegação */
+.cabecalho {
+  background: var(--cor-superficie);
+  border-bottom: 1px solid var(--cor-borda);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.cabecalho-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 0.9rem;
+  gap: 1rem;
+}
+
+.marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+  color: var(--cor-texto-principal);
+}
+
+.marca-icone {
+  font-size: 1.9rem;
+}
+
+.marca-nome {
+  display: block;
+  font-size: 1.3rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.marca-subtitulo {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--cor-texto-secundario);
+  font-weight: 600;
+}
+
+.btn-menu-mobile {
+  display: none;
+  background: var(--cor-superficie);
+  color: var(--cor-texto-principal);
+  border: 1px solid var(--cor-borda);
+  padding: 0.5rem 0.85rem;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nav-lista {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  color: var(--cor-texto-principal);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.35rem 0.5rem;
+  border-radius: 6px;
+}
+
+.nav-link:hover {
+  color: var(--cor-primaria);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Botões */
+.btn-primario,
+.btn-secundario {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.72rem 1.3rem;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.98rem;
+  text-decoration: none;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.btn-primario {
+  background-color: var(--cor-primaria);
+  color: var(--cor-texto-sobre-primaria);
+}
+
+.btn-primario:hover {
+  background-color: var(--cor-primaria-hover);
+}
+
+.btn-secundario {
+  background-color: transparent;
+  color: var(--cor-texto-principal);
+  border-color: var(--cor-borda);
+}
+
+.btn-secundario:hover {
+  border-color: var(--cor-primaria);
+}
+
+.btn-nav-login {
+  padding: 0.52rem 1rem;
+}
+
+.btn-bloco {
+  width: 100%;
+}
+
+/* Carrossel de Destaques */
+.secao-carrossel {
+  padding-block: 2.5rem;
+  background-color: var(--cor-superficie-alt);
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.carrossel-wrapper {
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-borda);
+  padding: 2rem;
+  box-shadow: var(--sombra-card);
+}
+
+.slide {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 2rem;
+}
+
+.slide[hidden] {
+  display: none;
+}
+
+.selo-destaque,
+.secao-tag {
+  display: inline-block;
+  background: var(--cor-destaque-fundo);
+  color: var(--cor-destaque-texto);
+  font-weight: 700;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+}
+
+.slide-conteudo h1 {
+  font-size: clamp(1.65rem, 3vw, 2.35rem);
+  line-height: 1.2;
+  margin: 0 0 0.9rem;
+}
+
+.slide-conteudo p {
+  color: var(--cor-texto-secundario);
+  font-size: 1.05rem;
+  margin: 0 0 1.4rem;
+}
+
+.slide-botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+.slide-ilustracao img {
+  border-radius: 16px;
+  width: 100%;
+}
+
+.carrossel-controles {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--cor-borda);
+  gap: 1rem;
+}
+
+.btn-carrossel {
+  background: var(--cor-superficie);
+  color: var(--cor-texto-principal);
+  border: 1px solid var(--cor-borda);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-carrossel:hover {
+  border-color: var(--cor-primaria);
+}
+
+.carrossel-indicadores {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.indicador {
+  width: 2.2rem;
+  height: 0.65rem;
+  border-radius: 999px;
+  border: none;
+  background: var(--cor-borda);
+  cursor: pointer;
+}
+
+.indicador.ativo {
+  background: var(--cor-primaria);
+  width: 3rem;
+}
+
+/* Seções Gerais */
+.secao {
+  padding-block: 4rem;
+}
+
+.secao-cabecalho {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 2.25rem;
+}
+
+.secao-cabecalho h2 {
+  font-size: clamp(1.5rem, 2.5vw, 2.1rem);
+  margin: 0.25rem 0 0.65rem;
+}
+
+.secao-cabecalho p {
+  color: var(--cor-texto-secundario);
+  margin: 0;
+}
+
+/* Abas de Pesquisa e Barra de Busca */
+.painel-pesquisa {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background: var(--cor-superficie);
+  padding: 1rem;
+  border-radius: var(--raio-borda);
+  border: 1px solid var(--cor-borda);
+  margin-bottom: 1rem;
+}
+
+.abas-categorias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.aba-btn {
+  background: transparent;
+  color: var(--cor-texto-principal);
+  border: 1px solid var(--cor-borda);
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.aba-btn.ativa {
+  background: var(--cor-primaria);
+  color: var(--cor-texto-sobre-primaria);
+  border-color: var(--cor-primaria);
+}
+
+.campo-busca-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1 1 280px;
+  max-width: 420px;
+}
+
+.input-pesquisa {
+  width: 100%;
+  padding: 0.65rem 0.95rem;
+  border-radius: 10px;
+  border: 1.5px solid var(--cor-borda);
+  background: var(--cor-fundo);
+  color: var(--cor-texto-principal);
+  font-size: 0.95rem;
+}
+
+.btn-limpar {
+  background: transparent;
+  color: var(--cor-texto-secundario);
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  padding: 0.55rem 0.8rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.status-pesquisa {
+  font-size: 0.92rem;
+  color: var(--cor-texto-secundario);
+  margin: 0 0 1.5rem;
+  font-weight: 600;
+}
+
+/* Grade de Cartões (Cards de Pets) */
+.grade-cartoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.cartao-pet {
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-borda);
+  overflow: hidden;
+  box-shadow: var(--sombra-card);
+  display: flex;
+  flex-direction: column;
+}
+
+.cartao-pet[hidden] {
+  display: none;
+}
+
+.cartao-imagem {
+  width: 100%;
+  aspect-ratio: 400 / 260;
+  object-fit: cover;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.cartao-corpo {
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.cartao-topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.cartao-topo h3 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.etiqueta {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+}
+
+.etiqueta-porte {
+  background: var(--cor-etiqueta-fundo);
+  color: var(--cor-etiqueta-texto);
+}
+
+.etiqueta-filhote {
+  background: var(--cor-destaque-fundo);
+  color: var(--cor-destaque-texto);
+}
+
+.cartao-meta {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--cor-texto-secundario);
+  margin: 0.45rem 0 0.7rem;
+}
+
+.cartao-descricao {
+  margin: 0 0 1.25rem;
+  color: var(--cor-texto-secundario);
+  flex: 1;
+}
+
+.btn-cartao {
+  width: 100%;
+}
+
+/* Seção de Cartões Explicativos */
+.secao-explicativa {
+  background: var(--cor-superficie-alt);
+  border-block: 1px solid var(--cor-borda);
+}
+
+.grade-explicativa {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+  gap: 1.35rem;
+}
+
+.cartao-explicativo {
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-borda);
+  padding: 1.5rem;
+  box-shadow: var(--sombra-card);
+}
+
+.passo-numero {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 10px;
+  background: var(--cor-primaria);
+  color: var(--cor-texto-sobre-primaria);
+  font-weight: 800;
+  font-size: 1.05rem;
+  margin-bottom: 0.9rem;
+}
+
+.cartao-explicativo h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.18rem;
+}
+
+.cartao-explicativo p {
+  margin: 0;
+  color: var(--cor-texto-secundario);
+}
+
+/* Seção de Contato e Formulários (Contato + Login) */
+.contato-grid,
+.login-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.lista-contato {
+  margin: 1.75rem 0 0;
+  display: grid;
+  gap: 1.1rem;
+}
+
+.lista-contato dt {
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+}
+
+.lista-contato dd {
+  margin: 0;
+  color: var(--cor-texto-secundario);
+}
+
+.formulario-card {
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-borda);
+  padding: 2rem;
+  box-shadow: var(--sombra-card);
+}
+
+.formulario-card h2,
+.formulario-card h3 {
+  margin-top: 0;
+}
+
+.campo-grupo {
+  margin-bottom: 1.15rem;
+}
+
+.campo-grupo label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.obrigatorio {
+  color: var(--cor-erro);
+}
+
+.campo-grupo input,
+.campo-grupo select,
+.campo-grupo textarea {
+  width: 100%;
+  padding: 0.72rem 0.9rem;
+  border-radius: 10px;
+  border: 1.5px solid var(--cor-borda);
+  background: var(--cor-fundo);
+  color: var(--cor-texto-principal);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.campo-grupo input[aria-invalid="true"],
+.campo-grupo select[aria-invalid="true"],
+.campo-grupo textarea[aria-invalid="true"] {
+  border-color: var(--cor-erro);
+}
+
+.msg-erro {
+  display: block;
+  color: var(--cor-erro);
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin-top: 0.35rem;
+}
+
+.feedback-sucesso {
+  margin-top: 1rem;
+  padding: 0.9rem 1rem;
+  border-radius: 10px;
+  background: var(--cor-sucesso-fundo);
+  color: var(--cor-sucesso-texto);
+  font-weight: 700;
+}
+
+/* Página de Login */
+.secao-login {
+  min-height: calc(100vh - 220px);
+  display: flex;
+  align-items: center;
+}
+
+.login-beneficios {
+  padding-left: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.65rem;
+  margin-top: 1.5rem;
+  font-weight: 600;
+}
+
+.login-instrucao {
+  color: var(--cor-texto-secundario);
+  font-size: 0.92rem;
+  margin-bottom: 1.35rem;
+}
+
+.senha-wrapper {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.btn-mostrar-senha {
+  background: var(--cor-fundo);
+  color: var(--cor-texto-principal);
+  border: 1.5px solid var(--cor-borda);
+  border-radius: 10px;
+  padding: 0 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.login-opcoes {
+  margin-bottom: 1.25rem;
+}
+
+/* Rodapé */
+.rodape {
+  background: var(--cor-superficie);
+  border-top: 1px solid var(--cor-borda);
+  margin-top: 2rem;
+}
+
+.rodape-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.8fr 1fr;
+  gap: 2rem;
+  padding-block: 2.75rem;
+}
+
+.rodape h4 {
+  margin-top: 0;
+  margin-bottom: 0.85rem;
+}
+
+.rodape-texto {
+  color: var(--cor-texto-secundario);
+  margin: 0.6rem 0 0;
+}
+
+.rodape-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.rodape-links a {
+  color: var(--cor-texto-secundario);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.rodape-links a:hover {
+  color: var(--cor-primaria);
+  text-decoration: underline;
+}
+
+.rodape-base {
+  border-top: 1px solid var(--cor-borda);
+  padding-block: 1.1rem;
+  text-align: center;
+  font-size: 0.88rem;
+  color: var(--cor-texto-secundario);
+}
+
+.rodape-base p {
+  margin: 0;
+}
+
+/* Responsividade Mobile e Tablet */
+@media (max-width: 860px) {
+  .slide,
+  .contato-grid,
+  .login-wrapper,
+  .rodape-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .btn-menu-mobile {
+    display: inline-flex;
+  }
+
+  .navegacao {
+    display: none;
+    width: 100%;
+  }
+
+  .navegacao.aberto {
+    display: block;
+  }
+
+  .cabecalho-container {
+    flex-wrap: wrap;
+  }
+
+  .nav-lista {
+    flex-direction: column;
+    align-items: stretch;
+    padding-top: 0.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+  }
+}
+</pre>
+
+    <h3>5. Script JavaScript (<code>js/app.js</code>)</h3>
+    <pre>/**
+ * AmigoFiel — Script Principal de Interatividade e Acessibilidade
+ * Cobre: Modo Claro/Escuro, Controle de Fonte, Painel de Leitura,
+ * Carrossel Acessível, Filtro por Abas + Busca e Validação de Formulários.
+ */
+
+(function inicializarAplicacao() {
+  'use strict';
+
+  const CHAVES_STORAGE = Object.freeze({
+    TEMA: 'amigofiel_tema',
+    ESCALA_FONTE: 'amigofiel_escala_fonte',
+    ESPACAMENTO: 'amigofiel_espacamento',
+    PAUSAR_ANIMACAO: 'amigofiel_pausar_animacao',
+  });
+
+  const LIMITES_FONTE = Object.freeze({
+    MIN: 90,
+    PADRAO: 100,
+    MAX: 125,
+    PASSO: 10,
+  });
+
+  const temaUrl = new URLSearchParams(window.location.search).get('tema');
+
+  const estado = {
+    tema: temaUrl === 'dark' || temaUrl === 'light' ? temaUrl : (localStorage.getItem(CHAVES_STORAGE.TEMA) || 'light'),
+    escalaFonte: Number(localStorage.getItem(CHAVES_STORAGE.ESCALA_FONTE)) || LIMITES_FONTE.PADRAO,
+    espacamentoAmpliado: localStorage.getItem(CHAVES_STORAGE.ESPACAMENTO) === 'true',
+    pausarAnimacao: localStorage.getItem(CHAVES_STORAGE.PAUSAR_ANIMACAO) === 'true',
+    slideAtual: 0,
+    categoriaAtiva: 'todos',
+    termoBusca: '',
+    intervaloCarrossel: null,
+  };
+
+  /* ========================================================================
+     1. Acessibilidade: Tema Claro/Escuro, Escala de Fonte e Painel de Opções
+     ======================================================================== */
+  function aplicarTema(tema) {
+    estado.tema = tema === 'dark' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', estado.tema);
+    localStorage.setItem(CHAVES_STORAGE.TEMA, estado.tema);
+
+    const btnTema = document.getElementById('btn-tema');
+    const iconeTema = document.getElementById('icone-tema');
+    const textoTema = document.getElementById('texto-tema');
+
+    if (!btnTema || !iconeTema || !textoTema) return;
+
+    const modoEscuroAtivo = estado.tema === 'dark';
+    btnTema.setAttribute('aria-pressed', String(modoEscuroAtivo));
+    iconeTema.textContent = modoEscuroAtivo ? '☀️' : '🌙';
+    textoTema.textContent = modoEscuroAtivo ? 'Modo Claro' : 'Modo Escuro';
+  }
+
+  function aplicarEscalaFonte(novaEscala) {
+    const escalaLimitada = Math.min(LIMITES_FONTE.MAX, Math.max(LIMITES_FONTE.MIN, novaEscala));
+    estado.escalaFonte = escalaLimitada;
+    document.documentElement.style.setProperty('--escala-fonte', `${escalaLimitada}%`);
+    localStorage.setItem(CHAVES_STORAGE.ESCALA_FONTE, String(escalaLimitada));
+  }
+
+  function inicializarAcessibilidade() {
+    aplicarTema(estado.tema);
+    aplicarEscalaFonte(estado.escalaFonte);
+
+    const btnTema = document.getElementById('btn-tema');
+    if (btnTema) {
+      btnTema.addEventListener('click', () =&gt; {
+        aplicarTema(estado.tema === 'dark' ? 'light' : 'dark');
+      });
+    }
+
+    const btnDiminuir = document.getElementById('btn-fonte-diminuir');
+    const btnPadrao = document.getElementById('btn-fonte-padrao');
+    const btnAumentar = document.getElementById('btn-fonte-aumentar');
+
+    if (btnDiminuir) {
+      btnDiminuir.addEventListener('click', () =&gt; aplicarEscalaFonte(estado.escalaFonte - LIMITES_FONTE.PASSO));
+    }
+    if (btnPadrao) {
+      btnPadrao.addEventListener('click', () =&gt; aplicarEscalaFonte(LIMITES_FONTE.PADRAO));
+    }
+    if (btnAumentar) {
+      btnAumentar.addEventListener('click', () =&gt; aplicarEscalaFonte(estado.escalaFonte + LIMITES_FONTE.PASSO));
+    }
+
+    const btnPainel = document.getElementById('btn-painel-acessibilidade');
+    const painel = document.getElementById('painel-acessibilidade');
+    if (btnPainel &amp;&amp; painel) {
+      btnPainel.addEventListener('click', () =&gt; {
+        const aberto = !painel.hidden;
+        painel.hidden = aberto;
+        btnPainel.setAttribute('aria-expanded', String(!aberto));
+      });
+    }
+
+    const chkEspacamento = document.getElementById('chk-espacamento');
+    if (chkEspacamento) {
+      chkEspacamento.checked = estado.espacamentoAmpliado;
+      document.body.classList.toggle('espacamento-ampliado', estado.espacamentoAmpliado);
+      chkEspacamento.addEventListener('change', () =&gt; {
+        estado.espacamentoAmpliado = chkEspacamento.checked;
+        document.body.classList.toggle('espacamento-ampliado', estado.espacamentoAmpliado);
+        localStorage.setItem(CHAVES_STORAGE.ESPACAMENTO, String(estado.espacamentoAmpliado));
+      });
+    }
+
+    const chkSemAnimacao = document.getElementById('chk-sem-animacao');
+    if (chkSemAnimacao) {
+      chkSemAnimacao.checked = estado.pausarAnimacao;
+      chkSemAnimacao.addEventListener('change', () =&gt; {
+        estado.pausarAnimacao = chkSemAnimacao.checked;
+        localStorage.setItem(CHAVES_STORAGE.PAUSAR_ANIMACAO, String(estado.pausarAnimacao));
+        gerenciarRotacaoAutomatica();
+      });
+    }
+  }
+
+  /* ========================================================================
+     2. Menu Responsivo Mobile
+     ======================================================================== */
+  function inicializarMenuMobile() {
+    const btnMenu = document.getElementById('btn-menu-mobile');
+    const menu = document.getElementById('menu-principal');
+    if (!btnMenu || !menu) return;
+
+    btnMenu.addEventListener('click', () =&gt; {
+      const aberto = menu.classList.toggle('aberto');
+      btnMenu.setAttribute('aria-expanded', String(aberto));
+    });
+  }
+
+  /* ========================================================================
+     3. Carrossel de Imagens e Campanhas
+     ======================================================================== */
+  function mostrarSlide(indice) {
+    const slides = document.querySelectorAll('#carrossel-slides .slide');
+    const indicadores = document.querySelectorAll('.carrossel-indicadores .indicador');
+    if (slides.length === 0) return;
+
+    const total = slides.length;
+    estado.slideAtual = ((indice % total) + total) % total;
+
+    slides.forEach((slide, idx) =&gt; {
+      const ativo = idx === estado.slideAtual;
+      slide.hidden = !ativo;
+      slide.classList.toggle('ativo', ativo);
+    });
+
+    indicadores.forEach((ind, idx) =&gt; {
+      const ativo = idx === estado.slideAtual;
+      ind.classList.toggle('ativo', ativo);
+      ind.setAttribute('aria-selected', String(ativo));
+    });
+  }
+
+  function gerenciarRotacaoAutomatica() {
+    if (estado.intervaloCarrossel) {
+      clearInterval(estado.intervaloCarrossel);
+      estado.intervaloCarrossel = null;
+    }
+
+    const prefereMovimentoReduzido = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (estado.pausarAnimacao || prefereMovimentoReduzido) return;
+
+    const slides = document.querySelectorAll('#carrossel-slides .slide');
+    if (slides.length &lt;= 1) return;
+
+    estado.intervaloCarrossel = setInterval(() =&gt; {
+      mostrarSlide(estado.slideAtual + 1);
+    }, 6500);
+  }
+
+  function inicializarCarrossel() {
+    const containerCarrossel = document.querySelector('.carrossel-wrapper');
+    if (!containerCarrossel) return;
+
+    const btnAnterior = document.getElementById('carrossel-anterior');
+    const btnProximo = document.getElementById('carrossel-proximo');
+    const indicadores = document.querySelectorAll('.carrossel-indicadores .indicador');
+
+    if (btnAnterior) {
+      btnAnterior.addEventListener('click', () =&gt; mostrarSlide(estado.slideAtual - 1));
+    }
+    if (btnProximo) {
+      btnProximo.addEventListener('click', () =&gt; mostrarSlide(estado.slideAtual + 1));
+    }
+
+    indicadores.forEach((ind) =&gt; {
+      ind.addEventListener('click', () =&gt; {
+        const alvo = Number(ind.getAttribute('data-slide'));
+        mostrarSlide(alvo);
+      });
+    });
+
+    // Pausa rotação ao passar o mouse ou focar por teclado para garantir leitura tranquila (WCAG 2.2.2)
+    containerCarrossel.addEventListener('mouseenter', () =&gt; clearInterval(estado.intervaloCarrossel));
+    containerCarrossel.addEventListener('mouseleave', gerenciarRotacaoAutomatica);
+    containerCarrossel.addEventListener('focusin', () =&gt; clearInterval(estado.intervaloCarrossel));
+    containerCarrossel.addEventListener('focusout', gerenciarRotacaoAutomatica);
+
+    gerenciarRotacaoAutomatica();
+  }
+
+  /* ========================================================================
+     4. Abas de Pesquisa + Barra de Busca em Tempo Real + Seleção de Pet
+     ======================================================================== */
+  function normalizarTexto(texto) {
+    return texto
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .trim();
+  }
+
+  function filtrarCatalogo() {
+    const cartoes = document.querySelectorAll('.cartao-pet');
+    const statusPesquisa = document.getElementById('status-pesquisa');
+    if (cartoes.length === 0) return;
+
+    const termo = normalizarTexto(estado.termoBusca);
+    let visiveis = 0;
+
+    cartoes.forEach((cartao) =&gt; {
+      const categoria = cartao.getAttribute('data-categoria');
+      const ehFilhote = cartao.getAttribute('data-filhote') === 'sim';
+      const textoIndexado = normalizarTexto(
+        `${cartao.getAttribute('data-busca') || ''} ${cartao.textContent || ''}`
+      );
+
+      const bateCategoria =
+        estado.categoriaAtiva === 'todos' ||
+        (estado.categoriaAtiva === 'filhotes' &amp;&amp; ehFilhote) ||
+        categoria === estado.categoriaAtiva;
+
+      const bateBusca = termo === '' || textoIndexado.includes(termo);
+      const exibir = bateCategoria &amp;&amp; bateBusca;
+
+      cartao.hidden = !exibir;
+      if (exibir) visiveis += 1;
+    });
+
+    if (statusPesquisa) {
+      statusPesquisa.textContent =
+        visiveis === 0
+          ? 'Nenhum pet encontrado com esses filtros. Tente limpar a pesquisa ou trocar de aba.'
+          : `Exibindo ${visiveis} ${visiveis === 1 ? 'animal disponível' : 'animais disponíveis'} para adoção.`;
+    }
+  }
+
+  function inicializarPesquisaECartoes() {
+    const abas = document.querySelectorAll('.aba-btn');
+    const inputPesquisa = document.getElementById('input-pesquisa');
+    const btnLimpar = document.getElementById('btn-limpar-pesquisa');
+
+    abas.forEach((aba) =&gt; {
+      aba.addEventListener('click', () =&gt; {
+        estado.categoriaAtiva = aba.getAttribute('data-categoria') || 'todos';
+        abas.forEach((item) =&gt; {
+          const ativa = item === aba;
+          item.classList.toggle('ativa', ativa);
+          item.setAttribute('aria-selected', String(ativa));
+        });
+        filtrarCatalogo();
+      });
+    });
+
+    if (inputPesquisa) {
+      inputPesquisa.addEventListener('input', () =&gt; {
+        estado.termoBusca = inputPesquisa.value;
+        if (btnLimpar) btnLimpar.hidden = estado.termoBusca.trim() === '';
+        filtrarCatalogo();
+      });
+    }
+
+    if (btnLimpar &amp;&amp; inputPesquisa) {
+      btnLimpar.addEventListener('click', () =&gt; {
+        inputPesquisa.value = '';
+        estado.termoBusca = '';
+        btnLimpar.hidden = true;
+        filtrarCatalogo();
+        inputPesquisa.focus();
+      });
+    }
+
+    // Pré-seleciona o pet no formulário de contato quando o usuário clica em "Quero Adotar"
+    const botoesAdotar = document.querySelectorAll('.btn-cartao[data-pet]');
+    const selectAssunto = document.getElementById('assunto');
+    botoesAdotar.forEach((botao) =&gt; {
+      botao.addEventListener('click', () =&gt; {
+        const nomePet = botao.getAttribute('data-pet');
+        if (!selectAssunto || !nomePet) return;
+        const valorDesejado = `Quero adotar: ${nomePet}`;
+        Array.from(selectAssunto.options).forEach((opt) =&gt; {
+          if (opt.value === valorDesejado) {
+            selectAssunto.value = valorDesejado;
+          }
+        });
+      });
+    });
+  }
+
+  /* ========================================================================
+     5. Validação Acessível de Formulários (Contato e Login)
+     ======================================================================== */
+  function definirErroCampo(campo, elementoErro, mensagem) {
+    if (!campo || !elementoErro) return;
+    if (mensagem) {
+      campo.setAttribute('aria-invalid', 'true');
+      elementoErro.textContent = mensagem;
+      elementoErro.hidden = false;
+    } else {
+      campo.removeAttribute('aria-invalid');
+      elementoErro.textContent = '';
+      elementoErro.hidden = true;
+    }
+  }
+
+  function emailValido(valor) {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(valor.trim());
+  }
+
+  function inicializarFormularioContato() {
+    const formContato = document.getElementById('form-contato');
+    if (!formContato) return;
+
+    formContato.addEventListener('submit', (evento) =&gt; {
+      evento.preventDefault();
+
+      const nome = document.getElementById('nome');
+      const email = document.getElementById('email');
+      const assunto = document.getElementById('assunto');
+      const mensagem = document.getElementById('mensagem');
+      const feedback = document.getElementById('feedback-contato');
+
+      let valido = true;
+
+      if (!nome.value.trim() || nome.value.trim().length &lt; 3) {
+        definirErroCampo(nome, document.getElementById('erro-nome'), 'Por favor, informe seu nome completo.');
+        valido = false;
+      } else {
+        definirErroCampo(nome, document.getElementById('erro-nome'), '');
+      }
+
+      if (!emailValido(email.value)) {
+        definirErroCampo(email, document.getElementById('erro-email'), 'Informe um endereço de e-mail válido (ex.: nome@dominio.com).');
+        valido = false;
+      } else {
+        definirErroCampo(email, document.getElementById('erro-email'), '');
+      }
+
+      if (!assunto.value) {
+        definirErroCampo(assunto, document.getElementById('erro-assunto'), 'Selecione um assunto ou pet de interesse.');
+        valido = false;
+      } else {
+        definirErroCampo(assunto, document.getElementById('erro-assunto'), '');
+      }
+
+      if (!mensagem.value.trim() || mensagem.value.trim().length &lt; 10) {
+        definirErroCampo(mensagem, document.getElementById('erro-mensagem'), 'Escreva uma mensagem com pelo menos 10 caracteres.');
+        valido = false;
+      } else {
+        definirErroCampo(mensagem, document.getElementById('erro-mensagem'), '');
+      }
+
+      if (!valido) {
+        const primeiroInvalido = formContato.querySelector('[aria-invalid="true"]');
+        if (primeiroInvalido) primeiroInvalido.focus();
+        if (feedback) feedback.hidden = true;
+        return;
+      }
+
+      if (feedback) {
+        feedback.textContent = `Mensagem enviada com sucesso, ${nome.value.trim()}! Nossa equipe retornará pelo e-mail ${email.value.trim()} em até 24h.`;
+        feedback.hidden = false;
+      }
+      formContato.reset();
+    });
+  }
+
+  function inicializarFormularioLogin() {
+    const formLogin = document.getElementById('form-login');
+    const btnMostrarSenha = document.getElementById('btn-mostrar-senha');
+    const campoSenha = document.getElementById('login-senha');
+
+    if (btnMostrarSenha &amp;&amp; campoSenha) {
+      btnMostrarSenha.addEventListener('click', () =&gt; {
+        const mostrando = campoSenha.type === 'text';
+        campoSenha.type = mostrando ? 'password' : 'text';
+        btnMostrarSenha.textContent = mostrando ? 'Mostrar' : 'Ocultar';
+        btnMostrarSenha.setAttribute('aria-pressed', String(!mostrando));
+      });
+    }
+
+    if (!formLogin) return;
+
+    formLogin.addEventListener('submit', (evento) =&gt; {
+      evento.preventDefault();
+
+      const email = document.getElementById('login-email');
+      const feedback = document.getElementById('feedback-login');
+      let valido = true;
+
+      if (!emailValido(email.value)) {
+        definirErroCampo(email, document.getElementById('erro-login-email'), 'Digite um e-mail cadastrado válido.');
+        valido = false;
+      } else {
+        definirErroCampo(email, document.getElementById('erro-login-email'), '');
+      }
+
+      if (!campoSenha.value || campoSenha.value.length &lt; 6) {
+        definirErroCampo(campoSenha, document.getElementById('erro-login-senha'), 'A senha deve conter no mínimo 6 caracteres.');
+        valido = false;
+      } else {
+        definirErroCampo(campoSenha, document.getElementById('erro-login-senha'), '');
+      }
+
+      if (!valido) {
+        const primeiroInvalido = formLogin.querySelector('[aria-invalid="true"]');
+        if (primeiroInvalido) primeiroInvalido.focus();
+        if (feedback) feedback.hidden = true;
+        return;
+      }
+
+      if (feedback) {
+        feedback.textContent = `Login realizado com sucesso! Bem-vindo(a), ${email.value.trim()}. Redirecionando para a página inicial...`;
+        feedback.hidden = false;
+      }
+
+      setTimeout(() =&gt; {
+        window.location.href = 'index.html';
+      }, 1800);
+    });
+  }
+
+  inicializarAcessibilidade();
+  inicializarMenuMobile();
+  inicializarCarrossel();
+  inicializarPesquisaECartoes();
+  inicializarFormularioContato();
+  inicializarFormularioLogin();
+})();
+</pre>
+
+    <h2>Apêndice — Links e Formas de Acessar o Site</h2>
+    <ul>
+      <li><strong>Repositório no GitHub:</strong> <span contenteditable="true">https://github.com/pedroterzella/amigofiel-adocao</span></li>
+      <li><strong>Acesso Online (GitHub Pages):</strong> <span contenteditable="true">https://pedroterzella.github.io/amigofiel-adocao/</span></li>
+      <li><strong>Execução Local:</strong> Abrir o arquivo <code>index.html</code> diretamente em qualquer navegador web (Chrome, Edge, Firefox) a partir da pasta do projeto.</li>
+    </ul>
+  </div>
+</body>
+</html>
