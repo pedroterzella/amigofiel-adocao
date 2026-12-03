@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Luna - Gata Cinza">
+  <rect width="400" height="260" fill="#E0F2FE"/>
+  <circle cx="200" cy="125" r="78" fill="#FFFFFF"/>
+  <polygon points="158,95 170,58 192,88" fill="#475569"/>
+  <polygon points="242,95 230,58 208,88" fill="#475569"/>
+  <circle cx="200" cy="125" r="45" fill="#64748B"/>
+  <circle cx="184" cy="120" r="6" fill="#ECFDF5"/>
+  <circle cx="216" cy="120" r="6" fill="#ECFDF5"/>
+  <circle cx="184" cy="120" r="3" fill="#0F172A"/>
+  <circle cx="216" cy="120" r="3" fill="#0F172A"/>
+  <polygon points="200,132 194,140 206,140" fill="#F59E0B"/>
+  <rect x="135" y="212" width="130" height="30" rx="15" fill="#0F766E"/>
+  <text x="200" y="232" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="14" fill="#FFFFFF">LUNA • 1.5 ANO</text>
+</svg>

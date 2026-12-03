@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Mel - Gata Tricolor">
+  <rect width="400" height="260" fill="#FCE7F3"/>
+  <circle cx="200" cy="125" r="78" fill="#FFFFFF"/>
+  <polygon points="158,95 170,58 192,88" fill="#1E293B"/>
+  <polygon points="242,95 230,58 208,88" fill="#D97706"/>
+  <circle cx="200" cy="125" r="45" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="3"/>
+  <circle cx="180" cy="108" r="16" fill="#D97706" opacity="0.6"/>
+  <circle cx="220" cy="108" r="14" fill="#334155" opacity="0.6"/>
+  <circle cx="184" cy="120" r="5" fill="#0F172A"/>
+  <circle cx="216" cy="120" r="5" fill="#0F172A"/>
+  <polygon points="200,132 194,140 206,140" fill="#BE185D"/>
+  <rect x="135" y="212" width="130" height="30" rx="15" fill="#831843"/>
+  <text x="200" y="232" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="14" fill="#FFFFFF">MEL • 2 ANOS</text>
+</svg>

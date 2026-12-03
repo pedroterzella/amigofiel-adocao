@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Área de Login para tutores, adotantes e voluntários da plataforma AmigoFiel.">
+  <title>Login | AmigoFiel — Área do Adotante e Voluntário</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#conteudo-login" class="skip-link">Pular para o formulário de login</a>
+
+  <!-- Barra de Acessibilidade também presente na Página de Login -->
+  <div class="barra-acessibilidade" role="region" aria-label="Barra de ferramentas de acessibilidade">
+    <div class="container acessibilidade-container">
+      <span class="acessibilidade-titulo">Acessibilidade (WCAG 2.1 AA):</span>
+      <div class="acessibilidade-controles">
+        <button type="button" id="btn-tema" class="btn-acessibilidade" aria-pressed="false" aria-label="Alternar modo escuro ou claro">
+          <span id="icone-tema" aria-hidden="true">🌙</span>
+          <span id="texto-tema">Modo Escuro</span>
+        </button>
+        <div class="grupo-fonte" role="group" aria-label="Controle de tamanho da fonte">
+          <button type="button" id="btn-fonte-diminuir" class="btn-acessibilidade" aria-label="Diminuir tamanho da fonte">A-</button>
+          <button type="button" id="btn-fonte-padrao" class="btn-acessibilidade" aria-label="Restaurar tamanho padrão da fonte">A</button>
+          <button type="button" id="btn-fonte-aumentar" class="btn-acessibilidade" aria-label="Aumentar tamanho da fonte">A+</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="cabecalho">
+    <div class="container cabecalho-container">
+      <a href="index.html" class="marca" aria-label="Voltar para a página inicial do AmigoFiel">
+        <span class="marca-icone" aria-hidden="true">🐾</span>
+        <div>
+          <span class="marca-nome">AmigoFiel</span>
+          <span class="marca-subtitulo">Adoção Responsável</span>
+        </div>
+      </a>
+      <nav aria-label="Navegação de retorno">
+        <a href="index.html" class="btn-secundario">← Voltar para o Início</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-login" class="secao secao-login">
+    <div class="container login-wrapper">
+      <div class="login-apresentacao">
+        <span class="secao-tag">Portal do Usuário</span>
+        <h1>Acompanhe seu processo de adoção ou voluntariado</h1>
+        <p>Acesse sua conta para consultar agendamentos de visita, baixar a carteira de vacinação digital do seu pet e receber dicas personalizadas de adaptação.</p>
+        <ul class="login-beneficios">
+          <li>✔ Histórico completo de saúde e vacinas do animal adotado</li>
+          <li>✔ Agendamento rápido de acompanhamento pós-adoção</li>
+          <li>✔ Certificado digital de voluntariado universitário</li>
+        </ul>
+      </div>
+
+      <section class="formulario-card login-card" aria-labelledby="titulo-form-login">
+        <h2 id="titulo-form-login">Entrar na sua Conta</h2>
+        <p class="login-instrucao">Para testar a demonstração, preencha qualquer e-mail válido e uma senha com no mínimo 6 caracteres.</p>
+
+        <form id="form-login" novalidate>
+          <div class="campo-grupo">
+            <label for="login-email">E-mail cadastrado <span class="obrigatorio" aria-hidden="true">*</span></label>
+            <input type="email" id="login-email" name="email" required autocomplete="username" placeholder="pedro.terzella@sempreceub.com" aria-describedby="erro-login-email">
+            <span id="erro-login-email" class="msg-erro" role="alert" hidden></span>
+          </div>
+
+          <div class="campo-grupo">
+            <label for="login-senha">Senha de acesso <span class="obrigatorio" aria-hidden="true">*</span></label>
+            <div class="senha-wrapper">
+              <input type="password" id="login-senha" name="senha" required minlength="6" autocomplete="current-password" placeholder="Mínimo de 6 caracteres" aria-describedby="erro-login-senha">
+              <button type="button" id="btn-mostrar-senha" class="btn-mostrar-senha" aria-pressed="false" aria-label="Mostrar senha em texto">Mostrar</button>
+            </div>
+            <span id="erro-login-senha" class="msg-erro" role="alert" hidden></span>
+          </div>
+
+          <div class="login-opcoes">
+            <label class="toggle-opcao">
+              <input type="checkbox" id="lembrar-acesso">
+              <span>Manter conectado neste dispositivo</span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn-primario btn-bloco">Acessar Painel</button>
+          <div id="feedback-login" class="feedback-sucesso" role="status" aria-live="polite" hidden></div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape-base">
+      <div class="container">
+        <p>© 2026 AmigoFiel — Projeto Final de Desenvolvimento de Interfaces (CEUB) • Pedro Amaral Santana Terzella (RA: 22602612)</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

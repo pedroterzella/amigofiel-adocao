@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Simba - Filhote de Gato Laranja">
+  <rect width="400" height="260" fill="#FFEDD5"/>
+  <circle cx="200" cy="125" r="78" fill="#FFFFFF"/>
+  <polygon points="160,96 172,62 192,88" fill="#EA580C"/>
+  <polygon points="240,96 228,62 208,88" fill="#EA580C"/>
+  <circle cx="200" cy="125" r="43" fill="#FB923C"/>
+  <circle cx="185" cy="120" r="6" fill="#065F46"/>
+  <circle cx="215" cy="120" r="6" fill="#065F46"/>
+  <polygon points="200,132 195,139 205,139" fill="#7C2D12"/>
+  <rect x="130" y="212" width="140" height="30" rx="15" fill="#9A3412"/>
+  <text x="200" y="232" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="14" fill="#FFFFFF">SIMBA • 3 MESES</text>
+</svg>

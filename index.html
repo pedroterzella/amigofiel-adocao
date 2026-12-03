@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AmigoFiel — Plataforma de adoção responsável de cães e gatos, guia de cuidados e bem-estar animal em Brasília.">
+  <title>AmigoFiel | Adoção Responsável & Bem-Estar Animal</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
+  <!-- Barra/Aba Superior de Acessibilidade -->
+  <div class="barra-acessibilidade" role="region" aria-label="Barra de ferramentas de acessibilidade">
+    <div class="container acessibilidade-container">
+      <span class="acessibilidade-titulo">Acessibilidade (WCAG 2.1 AA):</span>
+      <div class="acessibilidade-controles">
+        <button type="button" id="btn-tema" class="btn-acessibilidade" aria-pressed="false" aria-label="Alternar modo escuro ou claro">
+          <span id="icone-tema" aria-hidden="true">🌙</span>
+          <span id="texto-tema">Modo Escuro</span>
+        </button>
+        <div class="grupo-fonte" role="group" aria-label="Controle de tamanho da fonte">
+          <button type="button" id="btn-fonte-diminuir" class="btn-acessibilidade" aria-label="Diminuir tamanho da fonte">A-</button>
+          <button type="button" id="btn-fonte-padrao" class="btn-acessibilidade" aria-label="Restaurar tamanho padrão da fonte">A</button>
+          <button type="button" id="btn-fonte-aumentar" class="btn-acessibilidade" aria-label="Aumentar tamanho da fonte">A+</button>
+        </div>
+        <button type="button" id="btn-painel-acessibilidade" class="btn-acessibilidade" aria-expanded="false" aria-controls="painel-acessibilidade">
+          ⚙️ Opções de Leitura
+        </button>
+      </div>
+    </div>
+
+    <!-- Aba Expansível de Acessibilidade -->
+    <div id="painel-acessibilidade" class="painel-acessibilidade" hidden>
+      <div class="container painel-grid">
+        <div>
+          <strong>Recursos Ativos de Acessibilidade</strong>
+          <p>Navegação completa por teclado (Tab/Shift+Tab), contraste mínimo superior a 4.5:1 (padrão WCAG AA) e suporte a leitores de tela.</p>
+        </div>
+        <div class="painel-acoes">
+          <label class="toggle-opcao">
+            <input type="checkbox" id="chk-espacamento">
+            <span>Aumentar espaçamento entre linhas</span>
+          </label>
+          <label class="toggle-opcao">
+            <input type="checkbox" id="chk-sem-animacao">
+            <span>Pausar animações do carrossel</span>
+          </label>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cabeçalho Principal -->
+  <header class="cabecalho">
+    <div class="container cabecalho-container">
+      <a href="index.html" class="marca" aria-label="AmigoFiel - Página inicial">
+        <span class="marca-icone" aria-hidden="true">🐾</span>
+        <div>
+          <span class="marca-nome">AmigoFiel</span>
+          <span class="marca-subtitulo">Adoção Responsável</span>
+        </div>
+      </a>
+
+      <button type="button" class="btn-menu-mobile" id="btn-menu-mobile" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu de navegação">
+        ☰ Menu
+      </button>
+
+      <nav id="menu-principal" class="navegacao" aria-label="Navegação principal">
+        <ul class="nav-lista">
+          <li><a href="#destaques" class="nav-link">Destaques</a></li>
+          <li><a href="#adotar" class="nav-link">Pets para Adoção</a></li>
+          <li><a href="#como-funciona" class="nav-link">Como Funciona</a></li>
+          <li><a href="#contato" class="nav-link">Contato</a></li>
+          <li><a href="login.html" class="btn-primario btn-nav-login">Área de Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- Seção Hero + Carrossel de Imagens -->
+    <section id="destaques" class="secao-carrossel" aria-roledescription="carousel" aria-label="Campanhas e histórias em destaque">
+      <div class="container">
+        <div class="carrossel-wrapper">
+          <div class="carrossel-slides" id="carrossel-slides" aria-live="polite">
+            <!-- Slide 1 -->
+            <article class="slide ativo" role="group" aria-roledescription="slide" aria-label="1 de 3: Feira de Adoção Responsável">
+              <div class="slide-conteudo">
+                <span class="selo-destaque">Campanha 2026</span>
+                <h1>Transforme uma vida: adote um amigo leal hoje mesmo</h1>
+                <p>Todos os animais resgatados pelo AmigoFiel são vacinados, vermifugados, castrados e prontos para receber carinho em um novo lar seguro.</p>
+                <div class="slide-botoes">
+                  <a href="#adotar" class="btn-primario">Conhecer Pets Disponíveis</a>
+                  <a href="#como-funciona" class="btn-secundario">Entender o Processo</a>
+                </div>
+              </div>
+              <div class="slide-ilustracao">
+                <img src="assets/banner-adocao.svg" alt="Ilustração acolhedora de um cão caramelo e um gato tigrado lado a lado em um parque ensolarado" width="520" height="360">
+              </div>
+            </article>
+
+            <!-- Slide 2 -->
+            <article class="slide" role="group" aria-roledescription="slide" aria-label="2 de 3: Mutirão de Vacinação e Castração" hidden>
+              <div class="slide-conteudo">
+                <span class="selo-destaque">Saúde & Bem-Estar</span>
+                <h1>Acompanhamento veterinário gratuito nos primeiros 60 dias</h1>
+                <p>Nossa equipe orienta novos tutores sobre alimentação equilibrada, adaptação ao ambiente e calendário completo de vacinas.</p>
+                <div class="slide-botoes">
+                  <a href="#como-funciona" class="btn-primario">Ver Guia de Cuidados</a>
+                  <a href="#contato" class="btn-secundario">Agendar Visita</a>
+                </div>
+              </div>
+              <div class="slide-ilustracao">
+                <img src="assets/banner-cuidados.svg" alt="Ilustração de atendimento veterinário preventivo com estetoscópio, coração verde e cão saudável" width="520" height="360">
+              </div>
+            </article>
+
+            <!-- Slide 3 -->
+            <article class="slide" role="group" aria-roledescription="slide" aria-label="3 de 3: Programa Lar Temporário e Voluntariado" hidden>
+              <div class="slide-conteudo">
+                <span class="selo-destaque">Engajamento Comunitário</span>
+                <h1>Não pode adotar agora? Seja voluntário ou padrinho!</h1>
+                <p>Ajude com lar temporário, doação de ração ou passeios guiados aos finais de semana no nosso abrigo em Brasília.</p>
+                <div class="slide-botoes">
+                  <a href="login.html" class="btn-primario">Acessar Painel do Voluntário</a>
+                  <a href="#contato" class="btn-secundario">Falar com a Equipe</a>
+                </div>
+              </div>
+              <div class="slide-ilustracao">
+                <img src="assets/banner-voluntario.svg" alt="Ilustração de voluntários cuidando de filhotes resgatados com símbolo de proteção animal" width="520" height="360">
+              </div>
+            </article>
+          </div>
+
+          <!-- Controles do Carrossel -->
+          <div class="carrossel-controles">
+            <button type="button" class="btn-carrossel" id="carrossel-anterior" aria-label="Slide anterior">← Anterior</button>
+            <div class="carrossel-indicadores" role="tablist" aria-label="Selecionar slide do carrossel">
+              <button type="button" role="tab" class="indicador ativo" data-slide="0" aria-selected="true" aria-label="Slide 1: Adoção"></button>
+              <button type="button" role="tab" class="indicador" data-slide="1" aria-selected="false" aria-label="Slide 2: Saúde"></button>
+              <button type="button" role="tab" class="indicador" data-slide="2" aria-selected="false" aria-label="Slide 3: Voluntariado"></button>
+            </div>
+            <button type="button" class="btn-carrossel" id="carrossel-proximo" aria-label="Próximo slide">Próximo →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Abas de Pesquisa + Barra de Busca + Cartões de Pets -->
+    <section id="adotar" class="secao secao-catalogo" aria-labelledby="titulo-adotar">
+      <div class="container">
+        <div class="secao-cabecalho">
+          <span class="secao-tag">Encontre seu companheiro</span>
+          <h2 id="titulo-adotar">Pets Prontos para Adoção</h2>
+          <p>Use as abas de categoria ou pesquise por nome, porte ou personalidade para encontrar o pet ideal para sua rotina.</p>
+        </div>
+
+        <!-- Painel de Pesquisa e Abas -->
+        <div class="painel-pesquisa">
+          <div class="abas-categorias" role="tablist" aria-label="Filtrar animais por categoria">
+            <button type="button" role="tab" class="aba-btn ativa" data-categoria="todos" aria-selected="true">Todos (6)</button>
+            <button type="button" role="tab" class="aba-btn" data-categoria="caes" aria-selected="false">Cães (3)</button>
+            <button type="button" role="tab" class="aba-btn" data-categoria="gatos" aria-selected="false">Gatos (3)</button>
+            <button type="button" role="tab" class="aba-btn" data-categoria="filhotes" aria-selected="false">Filhotes (2)</button>
+          </div>
+
+          <div class="campo-busca-wrapper" role="search">
+            <label for="input-pesquisa" class="sr-only">Pesquisar pet por nome, porte ou característica</label>
+            <input
+              type="search"
+              id="input-pesquisa"
+              class="input-pesquisa"
+              placeholder="Buscar por nome, porte (pequeno, médio) ou perfil..."
+              autocomplete="off"
+            >
+            <button type="button" id="btn-limpar-pesquisa" class="btn-limpar" hidden aria-label="Limpar pesquisa">Limpar</button>
+          </div>
+        </div>
+
+        <p id="status-pesquisa" class="status-pesquisa" role="status" aria-live="polite">Exibindo 6 animais disponíveis para adoção.</p>
+
+        <!-- Grade de Cartões (Cards) de Pets -->
+        <div id="grade-pets" class="grade-cartoes">
+          <!-- Os cartões são renderizados e filtrados dinamicamente pelo JS, mas já possuem fallback estático sem JS -->
+          <article class="cartao-pet" data-categoria="caes" data-filhote="nao" data-busca="thor cao cachorro medio docil brincalhao">
+            <img src="assets/pet-thor.svg" alt="Thor: cão sem raça definida caramelo de porte médio com olhar amigável" class="cartao-imagem" width="400" height="260">
+            <div class="cartao-corpo">
+              <div class="cartao-topo">
+                <h3>Thor</h3>
+                <span class="etiqueta etiqueta-porte">Porte Médio</span>
+              </div>
+              <p class="cartao-meta">2 anos • Macho • Vacinado e Castrado</p>
+              <p class="cartao-descricao">Muito dócil, adora passeios ao ar livre e convive super bem com crianças e outros cães.</p>
+              <a href="#contato" class="btn-primario btn-cartao" data-pet="Thor">Quero Adotar o Thor</a>
+            </div>
+          </article>
+
+          <article class="cartao-pet" data-categoria="gatos" data-filhote="nao" data-busca="luna gata femea pequeno calma apartamento">
+            <img src="assets/pet-luna.svg" alt="Luna: gata cinza tigrada de porte pequeno descansando tranquila" class="cartao-imagem" width="400" height="260">
+            <div class="cartao-corpo">
+              <div class="cartao-topo">
+                <h3>Luna</h3>
+                <span class="etiqueta etiqueta-porte">Porte Pequeno</span>
+              </div>
+              <p class="cartao-meta">1 ano e 6 meses • Fêmea • Castrada</p>
+              <p class="cartao-descricao">Tranquila, carinhosa e adaptada para apartamentos telados. Adora cochilar perto da janela.</p>
+              <a href="#contato" class="btn-primario btn-cartao" data-pet="Luna">Quero Adotar a Luna</a>
+            </div>
+          </article>
+
+          <article class="cartao-pet" data-categoria="caes" data-filhote="sim" data-busca="pipoca cao filhote pequeno alegre">
+            <img src="assets/pet-pipoca.svg" alt="Pipoca: filhote de cão branco com manchas marrons de porte pequeno" class="cartao-imagem" width="400" height="260">
+            <div class="cartao-corpo">
+              <div class="cartao-topo">
+                <h3>Pipoca</h3>
+                <span class="etiqueta etiqueta-filhote">Filhote • Pequeno</span>
+              </div>
+              <p class="cartao-meta">4 meses • Fêmea • 1ª Dose de Vacina</p>
+              <p class="cartao-descricao">Curiosa, esperta e cheia de energia. Ideal para famílias que buscam alegria dentro de casa.</p>
+              <a href="#contato" class="btn-primario btn-cartao" data-pet="Pipoca">Quero Adotar a Pipoca</a>
+            </div>
+          </article>
+
+          <article class="cartao-pet" data-categoria="gatos" data-filhote="sim" data-busca="simba gato filhote laranja pequeno brincalhao">
+            <img src="assets/pet-simba.svg" alt="Simba: filhote de gato laranja de olhos verdes muito curioso" class="cartao-imagem" width="400" height="260">
+            <div class="cartao-corpo">
+              <div class="cartao-topo">
+                <h3>Simba</h3>
+                <span class="etiqueta etiqueta-filhote">Filhote • Pequeno</span>
+              </div>
+              <p class="cartao-meta">3 meses • Macho • Vermifugado</p>
+              <p class="cartao-descricao">Ronrona no colo desde o primeiro minuto e adora brinquedos interativos de bolinha.</p>
+              <a href="#contato" class="btn-primario btn-cartao" data-pet="Simba">Quero Adotar o Simba</a>
+            </div>
+          </article>
+
+          <article class="cartao-pet" data-categoria="caes" data-filhote="nao" data-busca="max cao grande protetor calmo">
+            <img src="assets/pet-max.svg" alt="Max: cão preto e castanho de porte grande com expressão serena" class="cartao-imagem" width="400" height="260">
+            <div class="cartao-corpo">
+              <div class="cartao-topo">
+                <h3>Max</h3>
+                <span class="etiqueta etiqueta-porte">Porte Grande</span>
+              </div>
+              <p class="cartao-meta">4 anos • Macho • Vacinado e Castrado</p>
+              <p class="cartao-descricao">Companheiro leal, obediente e muito equilibrado. Perfeito para casas com quintal espaçoso.</p>
+              <a href="#contato" class="btn-primario btn-cartao" data-pet="Max">Quero Adotar o Max</a>
+            </div>
+          </article>
+
+          <article class="cartao-pet" data-categoria="gatos" data-filhote="nao" data-busca="mel gata tricolor pequeno sociavel">
+            <img src="assets/pet-mel.svg" alt="Mel: gata tricolor branca, preta e laranja de porte pequeno" class="cartao-imagem" width="400" height="260">
+            <div class="cartao-corpo">
+              <div class="cartao-topo">
+                <h3>Mel</h3>
+                <span class="etiqueta etiqueta-porte">Porte Pequeno</span>
+              </div>
+              <p class="cartao-meta">2 anos • Fêmea • Vacinada e Castrada</p>
+              <p class="cartao-descricao">Muito sociável com outros gatos, silenciosa e acostumada com caixa de areia desde filhote.</p>
+              <a href="#contato" class="btn-primario btn-cartao" data-pet="Mel">Quero Adotar a Mel</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Cartões Explicativos (Como Funciona & Guia de Cuidados) -->
+    <section id="como-funciona" class="secao secao-explicativa" aria-labelledby="titulo-explicativo">
+      <div class="container">
+        <div class="secao-cabecalho">
+          <span class="secao-tag">Passo a Passo</span>
+          <h2 id="titulo-explicativo">Como Funciona a Adoção Responsável</h2>
+          <p>Nosso processo foi desenhado em 4 etapas simples para garantir segurança, saúde e bem-estar tanto para o pet quanto para sua família.</p>
+        </div>
+
+        <div class="grade-explicativa">
+          <article class="cartao-explicativo">
+            <div class="passo-numero" aria-hidden="true">01</div>
+            <h3>Escolha Consciente</h3>
+            <p>Explore os perfis acima considerando o espaço da sua residência, tempo disponível para passeios e rotina familiar.</p>
+          </article>
+
+          <article class="cartao-explicativo">
+            <div class="passo-numero" aria-hidden="true">02</div>
+            <h3>Entrevista Acolhedora</h3>
+            <p>Preencha o formulário de contato abaixo. Nossa equipe conversa com você para tirar dúvidas sobre adaptação e segurança.</p>
+          </article>
+
+          <article class="cartao-explicativo">
+            <div class="passo-numero" aria-hidden="true">03</div>
+            <h3>Visita e Encontro</h3>
+            <p>Agende um horário para conhecer o animal pessoalmente em Brasília, interagir com ele e receber a carteira de vacinação.</p>
+          </article>
+
+          <article class="cartao-explicativo">
+            <div class="passo-numero" aria-hidden="true">04</div>
+            <h3>Acompanhamento Pós-Adoção</h3>
+            <p>Assine o termo de guarda responsável e conte com suporte veterinário orientativo durante os primeiros meses no novo lar.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Contato com Formulário Acessível -->
+    <section id="contato" class="secao secao-contato" aria-labelledby="titulo-contato">
+      <div class="container contato-grid">
+        <div class="contato-info">
+          <span class="secao-tag">Fale Conosco</span>
+          <h2 id="titulo-contato">Entre em Contato ou Inicie uma Adoção</h2>
+          <p>Tem dúvidas sobre algum pet, quer agendar uma visita presencial ou deseja atuar como voluntário? Envie sua mensagem pelo formulário.</p>
+
+          <dl class="lista-contato">
+            <div>
+              <dt>📍 Endereço do Abrigo Parceiro</dt>
+              <dd>SEPN 707/907, Asa Norte — Brasília/DF</dd>
+            </div>
+            <div>
+              <dt>🕒 Horário de Visitação</dt>
+              <dd>Terça a Domingo, das 9h às 17h</dd>
+            </div>
+            <div>
+              <dt>✉️ E-mail Institucional</dt>
+              <dd>contato@amigofiel.org.br</dd>
+            </div>
+          </dl>
+        </div>
+
+        <form id="form-contato" class="formulario-card" novalidate>
+          <h3>Formulário de Interesse e Contato</h3>
+
+          <div class="campo-grupo">
+            <label for="nome">Nome completo <span class="obrigatorio" aria-hidden="true">*</span></label>
+            <input type="text" id="nome" name="nome" required autocomplete="name" placeholder="Ex.: Pedro Santana" aria-describedby="erro-nome">
+            <span id="erro-nome" class="msg-erro" role="alert" hidden></span>
+          </div>
+
+          <div class="campo-grupo">
+            <label for="email">E-mail para retorno <span class="obrigatorio" aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" required autocomplete="email" placeholder="seuemail@exemplo.com" aria-describedby="erro-email">
+            <span id="erro-email" class="msg-erro" role="alert" hidden></span>
+          </div>
+
+          <div class="campo-grupo">
+            <label for="assunto">Assunto / Pet de interesse <span class="obrigatorio" aria-hidden="true">*</span></label>
+            <select id="assunto" name="assunto" required aria-describedby="erro-assunto">
+              <option value="">Selecione uma opção...</option>
+              <option value="Quero adotar: Thor">Quero adotar: Thor (Cão)</option>
+              <option value="Quero adotar: Luna">Quero adotar: Luna (Gata)</option>
+              <option value="Quero adotar: Pipoca">Quero adotar: Pipoca (Filhote)</option>
+              <option value="Quero adotar: Simba">Quero adotar: Simba (Filhote)</option>
+              <option value="Quero adotar: Max">Quero adotar: Max (Cão)</option>
+              <option value="Quero adotar: Mel">Quero adotar: Mel (Gata)</option>
+              <option value="Voluntariado ou Doação">Quero ser Voluntário / Fazer Doação</option>
+              <option value="Dúvidas Gerais">Outras Dúvidas</option>
+            </select>
+            <span id="erro-assunto" class="msg-erro" role="alert" hidden></span>
+          </div>
+
+          <div class="campo-grupo">
+            <label for="mensagem">Sua mensagem <span class="obrigatorio" aria-hidden="true">*</span></label>
+            <textarea id="mensagem" name="mensagem" rows="4" required placeholder="Conte um pouco sobre sua rotina, residência e dúvidas..." aria-describedby="erro-mensagem"></textarea>
+            <span id="erro-mensagem" class="msg-erro" role="alert" hidden></span>
+          </div>
+
+          <button type="submit" class="btn-primario btn-bloco">Enviar Mensagem</button>
+          <div id="feedback-contato" class="feedback-sucesso" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé (Footer) -->
+  <footer class="rodape">
+    <div class="container rodape-grid">
+      <div>
+        <div class="marca marca-rodape">
+          <span class="marca-icone" aria-hidden="true">🐾</span>
+          <div>
+            <span class="marca-nome">AmigoFiel</span>
+            <span class="marca-subtitulo">Adoção Responsável</span>
+          </div>
+        </div>
+        <p class="rodape-texto">Plataforma web acessível desenvolvida com foco em usabilidade, psicologia das cores e diretrizes internacionais WCAG 2.1 Nível AA.</p>
+      </div>
+
+      <div>
+        <h4>Navegação Rápida</h4>
+        <ul class="rodape-links">
+          <li><a href="#destaques">Carrossel de Campanhas</a></li>
+          <li><a href="#adotar">Catálogo de Adoção</a></li>
+          <li><a href="#como-funciona">Como Funciona</a></li>
+          <li><a href="#contato">Formulário de Contato</a></li>
+          <li><a href="login.html">Página de Login</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Projeto Acadêmico — CEUB</h4>
+        <p class="rodape-texto">Disciplina: Desenvolvimento de Interfaces (2/2026)<br>Prof. Dr. Felipe Batista da Silva<br>Aluno: Pedro Amaral Santana Terzella (RA: 22602612)</p>
+      </div>
+    </div>
+    <div class="rodape-base">
+      <div class="container">
+        <p>© 2026 AmigoFiel — Todos os direitos reservados. Conformidade de contraste verificada (WCAG 2.1 AA/AAA).</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
